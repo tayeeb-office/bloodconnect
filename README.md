@@ -1,7 +1,7 @@
 # BloodConnect
 
 Matches blood donors to hospital requests as a **Constraint Satisfaction Problem (CSP)**.
-UIU Artificial Intelligence course project, 5 members.
+UIU Artificial Intelligence course project, Team MoonKnights.
 
 **Status: 20% (Foundation).** The matcher runs in the terminal. There is no website, ML model or A* yet.
 
@@ -51,16 +51,6 @@ python data/seed.py --check   # only compare, change nothing
 | `ml/` | Willingness model | 50% |
 | `api/` | FastAPI backend | 50% |
 | `web/` | Wireframes now, website later | 50% and 100% |
-
-## Who works on what
-
-| Member | 20% (now) | 50% | 100% |
-|---|---|---|---|
-| 1 | CSP model, plain backtracking | AC-3, MRV, forward checking | Special cases, comparison data |
-| 2 | Seed script, datasets, notebook | ML model, willingness score | Donor pages, notifications |
-| 3 | Repo, database schema, area nodes | Road graph, A* | Admin pages, deploy |
-| 4 | Tech stack notes, wireframes, README | API, login, database connection | Hospital pages, privacy masking |
-| 5 | Validator, tests | Benchmark, first web pages | Comparison charts, end-to-end tests |
 
 ## How the CSP works
 
