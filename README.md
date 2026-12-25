@@ -1,7 +1,7 @@
 # BloodConnect
 
 Matches blood donors to hospital requests as a **Constraint Satisfaction Problem (CSP)**.
-UIU Artificial Intelligence course project, 4 members.
+UIU Artificial Intelligence course project, 5 members.
 
 **Status: 20% (Foundation).** The matcher runs in the terminal. There is no website, ML model or A* yet.
 
