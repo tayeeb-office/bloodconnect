@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.45 Arial, Helvetica, sans-serif; color: #222; background: #fff; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 14px 28px; border-bottom: 2px solid #222; }
+header b { font-size: 20px; }
+nav span { margin-left: 24px; }
+nav .on { font-weight: bold; border-bottom: 3px solid #222; }
+main { padding: 22px 28px; display: grid; gap: 20px; }
+.two { display: grid; grid-template-columns: 340px 1fr; gap: 20px; align-items: start; }
+.half { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.box { border: 1.5px solid #555; border-radius: 6px; padding: 16px; }
+.cards .box b { display: block; font-size: 24px; }
+h2 { font-size: 17px; margin: 0 0 12px; }
+label { display: block; margin-bottom: 12px; }
+.field { display: block; border: 1px solid #777; border-radius: 4px; padding: 8px 10px; margin-top: 4px; background: #fafafa; }
+.btn { display: inline-block; border: 1.5px solid #222; border-radius: 4px; padding: 7px 14px; font-weight: bold; }
+.main { background: #222; color: #fff; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid #ccc; }
+th { border-bottom: 1.5px solid #555; }
+.note { color: #555; font-size: 13px; }
+.tag { border: 1px solid #555; border-radius: 10px; padding: 1px 9px; font-size: 13px; white-space: nowrap; }

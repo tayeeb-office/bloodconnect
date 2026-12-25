@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Wireframe: Hospital</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><b>BloodConnect</b><nav><span class="on">Requests</span><span>Matches</span><span>Notifications</span><span>Demo Hospital Dhanmondi</span></nav></header>
+<main>
+<div class="two">
+  <div class="box">
+    <h2>New blood request</h2>
+    <label>Blood group<span class="field">A+ &#9662;</span></label>
+    <label>Units<span class="field">3</span></label>
+    <label>Urgency<span class="field">Normal &#9662;</span></label>
+    <label>Needed on<span class="field">02 Dec 2026</span></label>
+    <span class="btn main">Post request</span>
+  </div>
+  <div class="box">
+    <h2>My requests</h2>
+    <table>
+      <tr><th>Request</th><th>Needs</th><th>Urgency</th><th>Date</th><th>Status</th><th></th></tr>
+      <tr><td>R001</td><td>3 &times; A+</td><td>Normal</td><td>02 Dec</td><td><span class="tag">2 of 3 matched</span></td><td>View &middot; Edit &middot; Cancel</td></tr>
+      <tr><td>R004</td><td>3 &times; O+</td><td>Critical</td><td>01 Dec</td><td><span class="tag">Open</span></td><td>View &middot; Edit &middot; Cancel</td></tr>
+    </table>
+    <p><span class="btn main">Find donors (auto-match)</span></p>
+  </div>
+</div>
+<div class="box">
+  <h2>Match result: R001</h2>
+  <table>
+    <tr><th>Unit</th><th>Donor</th><th>Group</th><th>Area</th><th>Phone</th><th>Travel</th><th>Willingness</th><th>Status</th></tr>
+    <tr><td>1</td><td>Nusrat S.</td><td>A+</td><td>Mirpur</td><td>01XXX-XXX123</td><td>35 min</td><td>0.72</td><td><span class="tag">Waiting for donor</span></td></tr>
+    <tr><td>2</td><td>Fardin Bhuiyan</td><td>A+</td><td>Mohakhali</td><td>Full number shown</td><td>28 min</td><td>0.61</td><td><span class="tag">Accepted</span></td></tr>
+    <tr><td>3</td><td colspan="6">No donor found. Reason: compatible donors are too far away.</td><td><span class="tag">Unmatched</span></td></tr>
+  </table>
+  <p class="note">Phone and exact area stay hidden until the donor accepts. All values on this page are examples.</p>
+</div>
+</main>
+</body>
+</html>

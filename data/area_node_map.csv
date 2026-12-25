@@ -1,0 +1,287 @@
+district,area,donors,node_id,node_name,method,km_to_node
+Ashulia,Zirabo,1,,,outside_graph,
+B.Baria,Unknown,1,,,outside_graph,
+Barisal,Barisal university,1,,,outside_graph,
+Barisal,Gournadi,1,,,outside_graph,
+Barisal,Mehendigonj,1,,,outside_graph,
+Barisal,Unknown,2,,,outside_graph,
+Bhairab,Unknown,1,,,outside_graph,
+Bhola,Unknown,1,,,outside_graph,
+Bogra,Unknown,3,,,outside_graph,
+Bogura,Unknown,1,,,outside_graph,
+Brahmanbaria,Kolta Bazar,1,,,outside_graph,
+Brahmanbaria,Sadar,2,,,outside_graph,
+Brahmanbaria,Unknown,4,,,outside_graph,
+Chandpur,Fotehpur,1,,,outside_graph,
+Chandpur,Unknown,1,,,outside_graph,
+Chittagong,Anwara (Rangadia),1,,,outside_graph,
+Chittagong,Bakolia,1,,,outside_graph,
+Chittagong,Bayejid,1,,,outside_graph,
+Chittagong,CEPZ,2,,,outside_graph,
+Chittagong,CU,1,,,outside_graph,
+Chittagong,"Chandgaon, BohadderHat",1,,,outside_graph,
+Chittagong,Chawkbazar,1,,,outside_graph,
+Chittagong,Khulshi,1,,,outside_graph,
+Chittagong,Lalkhan Bazaar,1,,,outside_graph,
+Chittagong,Mirsorai,1,,,outside_graph,
+Chittagong,Nandan Kanan,1,,,outside_graph,
+Chittagong,Potenga,1,,,outside_graph,
+Chittagong,Raozan,1,,,outside_graph,
+Chittagong,Unknown,20,,,outside_graph,
+Comilla,Badurtola,1,,,outside_graph,
+Comilla,Choddogram,1,,,outside_graph,
+Comilla,Debidwer,1,,,outside_graph,
+Comilla,Kandirpar,1,,,outside_graph,
+Comilla,Muradnagar,1,,,outside_graph,
+Comilla,Nangolkot,1,,,outside_graph,
+Comilla,Rajganj,1,,,outside_graph,
+Comilla,Unknown,10,,,outside_graph,
+Comilla/ Dhaka,Nangalkot,1,,,outside_graph,
+Cox'S Bazar,Ramu,1,,,outside_graph,
+Cox'S Bazar,Unknown,2,,,outside_graph,
+Dhaka,Adabor,1,N26,Shyamoli,nearest,0.88
+Dhaka,Agargao,1,N23,Agargaon,node,0.00
+Dhaka,Airport,2,N04,Airport,node,0.00
+Dhaka,Azimpur,3,N48,Nilkhet,nearest,0.61
+Dhaka,BAF Officer's Mess,1,N15,Cantonment,node,0.00
+Dhaka,"BR/A, Baridhara",1,N09,Baridhara,node,0.00
+Dhaka,Badda,9,N10,Badda,node,0.00
+Dhaka,Badda (Uttar),1,N10,Badda,node,0.00
+Dhaka,Baily road,1,N45,Shantinagar,nearest,0.49
+Dhaka,Banashree,1,N40,Banasree,node,0.00
+Dhaka,Banasree,3,N40,Banasree,node,0.00
+Dhaka,Banasree (South),1,N40,Banasree,node,0.00
+Dhaka,Banasree rampura,1,N40,Banasree,node,0.00
+Dhaka,"Banasree, Rampura",1,N40,Banasree,node,0.00
+Dhaka,Bangla Motor,1,N35,Karwan Bazar,nearest,0.56
+Dhaka,Baridhara DOHS,2,N07,Kuril,nearest,1.20
+Dhaka,Basabo,2,N42,Basabo,node,0.00
+Dhaka,Bashabo,1,N42,Basabo,node,0.00
+Dhaka,Bashudhara R/A,1,N08,Bashundhara R/A,node,0.00
+Dhaka,Bashundhara,1,N08,Bashundhara R/A,node,0.00
+Dhaka,Bashundhara R/A,5,N08,Bashundhara R/A,node,0.00
+Dhaka,Bosila,1,N28,Bosila,node,0.00
+Dhaka,Cantonment,6,N15,Cantonment,node,0.00
+Dhaka,Cantonment (Balughat),1,N15,Cantonment,nearest,1.59
+Dhaka,Cantonment (ECB),1,N15,Cantonment,nearest,0.46
+Dhaka,Cantonment (Manikdi),2,N15,Cantonment,nearest,0.46
+Dhaka,DMC,1,N49,Lalbagh,nearest,1.22
+Dhaka,Demra,4,N55,Demra,node,0.00
+Dhaka,Dhaka University,1,N47,Shahbag,nearest,0.66
+Dhaka,Dhaka college,1,N48,Nilkhet,node,0.00
+Dhaka,Dhaka university,2,N47,Shahbag,nearest,0.66
+Dhaka,Dhanmondi,14,N30,Dhanmondi,node,0.00
+Dhaka,Dhanmondi (Panthapath),2,N33,Kalabagan,nearest,0.46
+Dhaka,Dhanmondi (Zigatola),4,N31,Zigatola,node,0.00
+Dhaka,Dhanmondi 15,3,N30,Dhanmondi,node,0.00
+Dhaka,Dhanmondi 4/A,1,N30,Dhanmondi,node,0.00
+Dhaka,Dohar,1,,,outside_graph,
+Dhaka,Eskaton,1,N35,Karwan Bazar,nearest,0.79
+Dhaka,Eskaton Garden,1,N35,Karwan Bazar,nearest,0.79
+Dhaka,Farmgate,6,N34,Farmgate,node,0.00
+Dhaka,Gulshan,1,N11,Gulshan 2,node,0.00
+Dhaka,Gulshan (Shahjadpur),1,N11,Gulshan 2,nearest,1.02
+Dhaka,Gulshan / Jatrabari,1,N11,Gulshan 2,node,0.00
+Dhaka,Gulshan 2,3,N11,Gulshan 2,node,0.00
+Dhaka,Hajaribag,2,N32,Hazaribagh,node,0.00
+Dhaka,Hazaribagh,2,N32,Hazaribagh,node,0.00
+Dhaka,Ibrahimpur,1,N21,Mirpur 14,nearest,0.54
+Dhaka,Islampur,1,N50,Old Dhaka,nearest,0.46
+Dhaka,Jatrabari,17,N52,Jatrabari,node,0.00
+Dhaka,Jatrabari (Shonir Akhra),1,N53,Shonir Akhra,node,0.00
+Dhaka,Jurain Railgate,1,N54,Jurain,node,0.00
+Dhaka,Kalabagan,4,N33,Kalabagan,node,0.00
+Dhaka,Kallyanpur,3,N24,Kallyanpur,node,0.00
+Dhaka,Kamalapur,1,N44,Kamalapur,node,0.00
+Dhaka,Kamlapur,1,N44,Kamalapur,node,0.00
+Dhaka,Kamlapur (Shahjahanpur),1,N41,Khilgaon,nearest,0.93
+Dhaka,Karwan Bazar,1,N35,Karwan Bazar,node,0.00
+Dhaka,Keraniganj,4,N56,Keraniganj,node,0.00
+Dhaka,Keranigonj,1,N56,Keraniganj,node,0.00
+Dhaka,Khilgaon,6,N41,Khilgaon,node,0.00
+Dhaka,Khilgaon (Basahbo),1,N42,Basabo,node,0.00
+Dhaka,Khilgaon (Shahjahanpur),1,N41,Khilgaon,nearest,0.93
+Dhaka,Khilgoan,2,N41,Khilgaon,node,0.00
+Dhaka,Khilket,1,N06,Khilkhet,node,0.00
+Dhaka,Khilkhet,12,N06,Khilkhet,node,0.00
+Dhaka,Kuril,4,N07,Kuril,node,0.00
+Dhaka,Lalbag,1,N49,Lalbagh,node,0.00
+Dhaka,Lalbagh,1,N49,Lalbagh,node,0.00
+Dhaka,Lalmatia,2,N29,Lalmatia,node,0.00
+Dhaka,Malibagh,1,N38,Malibagh,node,0.00
+Dhaka,Mazar Road,1,N25,Gabtoli,nearest,0.84
+Dhaka,Merul Badda,1,N10,Badda,nearest,0.89
+Dhaka,Mirpur,19,N18,Mirpur 10,node,0.00
+Dhaka,Mirpur (Shawrapara),1,N22,Shewrapara,node,0.00
+Dhaka,Mirpur 1,13,N16,Mirpur 1,node,0.00
+Dhaka,Mirpur 10,6,N18,Mirpur 10,node,0.00
+Dhaka,Mirpur 11,5,N19,Mirpur 11,node,0.00
+Dhaka,Mirpur 11 (Polashnagar),1,N19,Mirpur 11,node,0.00
+Dhaka,Mirpur 12,3,N20,Mirpur 12,node,0.00
+Dhaka,Mirpur 13,2,N18,Mirpur 10,nearest,1.00
+Dhaka,Mirpur 14,5,N21,Mirpur 14,node,0.00
+Dhaka,Mirpur 2,4,N17,Mirpur 2,node,0.00
+Dhaka,Mirpur 2 (60 ft),1,N17,Mirpur 2,node,0.00
+Dhaka,Mirpur 6,1,N17,Mirpur 2,nearest,0.62
+Dhaka,Mogbazar,4,N37,Moghbazar,node,0.00
+Dhaka,Moghbazar,7,N37,Moghbazar,node,0.00
+Dhaka,Moghbazar (Wireless),2,N37,Moghbazar,node,0.00
+Dhaka,Mohakhali,3,N14,Mohakhali,node,0.00
+Dhaka,Mohakhali DOHS,1,N14,Mohakhali,node,0.00
+Dhaka,Mohakhali/Uttara,1,N14,Mohakhali,node,0.00
+Dhaka,Mohammadpur,16,N27,Mohammadpur,node,0.00
+Dhaka,Mohammadpur (Bosila),1,N28,Bosila,node,0.00
+Dhaka,"Mohammadpur, Shekhertek",2,N27,Mohammadpur,nearest,0.99
+Dhaka,Motijheel,5,N46,Motijheel,node,0.00
+Dhaka,Motijheel (Arambagh),1,N46,Motijheel,node,0.00
+Dhaka,Mugda,2,N43,Mugda,node,0.00
+Dhaka,Mugdapara,2,N43,Mugda,node,0.00
+Dhaka,Nakhalpara,1,N36,Tejgaon,nearest,0.79
+Dhaka,Narinda,1,N51,Wari,nearest,0.59
+Dhaka,New Eskaton,1,N35,Karwan Bazar,nearest,0.79
+Dhaka,Niketon,1,N12,Gulshan 1,nearest,0.90
+Dhaka,Nikunja,1,N07,Kuril,nearest,0.86
+Dhaka,Nilkhet,3,N48,Nilkhet,node,0.00
+Dhaka,North Badda,1,N10,Badda,node,0.00
+Dhaka,Notun bazar,1,N09,Baridhara,nearest,0.56
+Dhaka,Old Dhaka,1,N50,Old Dhaka,node,0.00
+Dhaka,Old Dhaka (Bangshal),1,N50,Old Dhaka,node,0.00
+Dhaka,PG (Shahbag),1,N47,Shahbag,node,0.00
+Dhaka,Palton,1,N46,Motijheel,nearest,0.51
+Dhaka,Purana Paltan,1,N46,Motijheel,nearest,0.51
+Dhaka,Purbo Bashaboo,1,N42,Basabo,node,0.00
+Dhaka,Rajarbag,1,N45,Shantinagar,nearest,0.52
+Dhaka,Rampura,15,N39,Rampura,node,0.00
+Dhaka,Rampura (Banasree),7,N40,Banasree,node,0.00
+Dhaka,Rampura (East),1,N39,Rampura,node,0.00
+Dhaka,Rayerbagh,1,N53,Shonir Akhra,nearest,1.00
+Dhaka,Rupnagar R/A,1,N19,Mirpur 11,nearest,1.33
+Dhaka,Saidabad,1,N51,Wari,nearest,0.72
+Dhaka,Shahbag,1,N47,Shahbag,node,0.00
+Dhaka,Shahjadpur,1,N11,Gulshan 2,nearest,1.02
+Dhaka,Shamoli,1,N26,Shyamoli,node,0.00
+Dhaka,Shanir Akhra,1,N53,Shonir Akhra,node,0.00
+Dhaka,Shantinagar,3,N45,Shantinagar,node,0.00
+Dhaka,Shewrapara,1,N22,Shewrapara,node,0.00
+Dhaka,Shonir Akhra,1,N53,Shonir Akhra,node,0.00
+Dhaka,Shyamoli,1,N26,Shyamoli,node,0.00
+Dhaka,Sonirakhra,1,N53,Shonir Akhra,node,0.00
+Dhaka,"Sonirakhra, Jatrabari",1,N53,Shonir Akhra,node,0.00
+Dhaka,"Taltola , Dakkhin Khan",1,N05,Dakshinkhan,node,0.00
+Dhaka,Tejgaon,3,N36,Tejgaon,node,0.00
+Dhaka,Tejgaon I/A,1,N36,Tejgaon,node,0.00
+Dhaka,Tikatuli,3,N51,Wari,nearest,0.53
+Dhaka,Unknown,236,,,unknown_area,
+Dhaka,Uttara,43,N02,Uttara,node,0.00
+Dhaka,Uttara (Sector 10),1,N03,Uttara Sector 10-14,node,0.00
+Dhaka,Uttara (Sector 14),1,N03,Uttara Sector 10-14,node,0.00
+Dhaka,"Uttara, Ashkona",1,N04,Airport,node,0.00
+Dhaka,"Uttara, Modhubag",1,N02,Uttara,node,0.00
+Dhaka,Wari,4,N51,Wari,node,0.00
+Dhaka,khilgaon,1,N41,Khilgaon,node,0.00
+Dhaka/Savar,Mohammadpur/JU,1,,,outside_graph,
+Faridpur,Boalmari,1,,,outside_graph,
+Faridpur,Kamlapur,1,,,outside_graph,
+Faridpur,Rajbari,1,,,outside_graph,
+Faridpur,Unknown,2,,,outside_graph,
+Feni,Sadar,1,,,outside_graph,
+Feni,Unknown,3,,,outside_graph,
+Gazipur,Chowrasta,1,N58,Gazipur,nearest,4.00
+Gazipur,DUET,1,N58,Gazipur,nearest,2.01
+Gazipur,Joydebpur,4,N58,Gazipur,node,0.00
+Gazipur,Kaliakoir,2,,,outside_graph,
+Gazipur,Kapasia,1,,,outside_graph,
+Gazipur,Konabari,1,,,outside_graph,
+Gazipur,Sadar,1,N58,Gazipur,node,0.00
+Gazipur,Shafipur,1,,,outside_graph,
+Gazipur,Sreepur,1,,,outside_graph,
+Gazipur,Tongi,14,N57,Tongi,node,0.00
+Gazipur,Unknown,14,N58,Gazipur,district_only,
+Gopalganj,Unknown,1,,,outside_graph,
+Jamalpur,Madergonj,1,,,outside_graph,
+Jamalpur,Unknown,1,,,outside_graph,
+Jessore,Unknown,4,,,outside_graph,
+Jhinaidah,Sadar,1,,,outside_graph,
+Khanepur,Unknown,1,,,outside_graph,
+Khulna,KUET,1,,,outside_graph,
+Khulna,Khalishpur,1,,,outside_graph,
+Khulna,Kotchandpur,1,,,outside_graph,
+Khulna,Nirala,1,,,outside_graph,
+Khulna,Unknown,7,,,outside_graph,
+Kishoreganj,Unknown,2,,,outside_graph,
+Kushtia,Unknown,3,,,outside_graph,
+Laxmipur,Sadar,1,,,outside_graph,
+Laxmipur,Unknown,2,,,outside_graph,
+Laxmipur/ Ctg,Unknown,1,,,outside_graph,
+Madaripur,Unknown,4,,,outside_graph,
+Magura,Unknown,1,,,outside_graph,
+Manikgonj,Unknown,2,,,outside_graph,
+Munshiganj,Malpara,1,,,outside_graph,
+Munshiganj,Unknown,2,,,outside_graph,
+Mymensingh,Unknown,3,,,outside_graph,
+Narail,Sadar,1,,,outside_graph,
+Narayanganj,Araihazar,1,,,outside_graph,
+Narayanganj,Bondor,1,N60,Narayanganj,node,0.00
+Narayanganj,Chittagong Road,1,N55,Demra,nearest,3.28
+Narayanganj,Fotulla,1,N60,Narayanganj,nearest,2.45
+Narayanganj,Jalkuri,1,N60,Narayanganj,nearest,4.44
+Narayanganj,Jamtola,1,N60,Narayanganj,node,0.00
+Narayanganj,Kachpur,1,,,outside_graph,
+Narayanganj,Nayapur,1,,,outside_graph,
+Narayanganj,Nitaigonj,1,N60,Narayanganj,node,0.00
+Narayanganj,Pagla Bazar,1,N54,Jurain,nearest,3.28
+Narayanganj,Rupgonj,2,,,outside_graph,
+Narayanganj,Rupsi,1,,,outside_graph,
+Narayanganj,Signboard,1,N55,Demra,nearest,3.27
+Narayanganj,Sonargaon,2,,,outside_graph,
+Narayanganj,Unknown,11,N60,Narayanganj,district_only,
+Narayanganj,"Utma, Sonargaon",1,,,outside_graph,
+Narsingdi,Sadar,1,,,outside_graph,
+Narsingdi,Shibpur,1,,,outside_graph,
+Narsingdi,Unknown,1,,,outside_graph,
+Nawabganj,Mridhakanda,1,,,outside_graph,
+Nawabganj,Unknown,2,,,outside_graph,
+Netrakona,Unknown,1,,,outside_graph,
+Netrokona,Unknown,2,,,outside_graph,
+Noakhali,Unknown,3,,,outside_graph,
+Norshindi,Madhobdi,1,,,outside_graph,
+Norshindi,Unknown,1,,,outside_graph,
+Pabna,Ishwardi,1,,,outside_graph,
+Pabna,Joypur Hat,1,,,outside_graph,
+Pabna,Unknown,2,,,outside_graph,
+Patuakhali,Sadar,1,,,outside_graph,
+Patuakhali,Unknown,1,,,outside_graph,
+Rajshahi,Kazla,1,,,outside_graph,
+Rajshahi,Rajshahi University,1,,,outside_graph,
+Rajshahi,Unknown,5,,,outside_graph,
+Rangamati,Kaptai,1,,,outside_graph,
+Rangpur,Unknown,3,,,outside_graph,
+Satkhira,Debhata,1,,,outside_graph,
+Satkhira,Unknown,1,,,outside_graph,
+Savar,Bank town,1,N59,Savar,node,0.00
+Savar,Dhamrai,2,,,outside_graph,
+Savar,JU,2,N59,Savar,nearest,3.66
+Savar,Nobinogor,1,,,outside_graph,
+Savar,Unknown,10,N59,Savar,district_only,
+Savar,"Vatpara, Radio Colony",1,N59,Savar,node,0.00
+Savar/Rangpur,Unknown,1,,,outside_graph,
+Shariatpur,Palong,1,,,outside_graph,
+Shariatpur,Sadar,1,,,outside_graph,
+Shatkhira,Unknown,1,,,outside_graph,
+Sherpur,Garidah,1,,,outside_graph,
+Sirajganj,Unknown,2,,,outside_graph,
+Sunamganj,Unknown,1,,,outside_graph,
+Sunamgonj,Unknown,1,,,outside_graph,
+Sutrapur,Rokonpur,1,,,outside_graph,
+Sylhet,Osmani Medical College,1,,,outside_graph,
+Sylhet,Stadium Market,1,,,outside_graph,
+Sylhet,Taltola,1,,,outside_graph,
+Sylhet,Unknown,8,,,outside_graph,
+Tangail,Akur-takur Para,1,,,outside_graph,
+Tangail,Ashekpur,1,,,outside_graph,
+Tangail,Dhanbari,1,,,outside_graph,
+Tangail,Elenga,1,,,outside_graph,
+Tangail,Kalihati,1,,,outside_graph,
+Tangail,Silimpur,1,,,outside_graph,
+Tangail,Unknown,1,,,outside_graph,
+Thakurhaon,Unknown,1,,,outside_graph,

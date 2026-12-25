@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="780" font-family="Arial" font-size="13"><rect width="1110" height="780" fill="#fff"/>
+<path d="M310 122H365V102H420" fill="none" stroke="#555" stroke-width="1.5"/>
+<text x="316" y="117" text-anchor="start" font-weight="bold">0..1</text>
+<text x="414" y="97" text-anchor="end" font-weight="bold">1</text>
+<path d="M800 122H745V102H690" fill="none" stroke="#555" stroke-width="1.5"/>
+<text x="794" y="117" text-anchor="end" font-weight="bold">0..1</text>
+<text x="696" y="97" text-anchor="start" font-weight="bold">1</text>
+<path d="M40 392H14V102H40" fill="none" stroke="#555" stroke-width="1.5"/>
+<text x="34" y="387" text-anchor="end" font-weight="bold">N</text>
+<text x="34" y="97" text-anchor="end" font-weight="bold">1</text>
+<path d="M420 392H365V372H310" fill="none" stroke="#555" stroke-width="1.5"/>
+<text x="414" y="387" text-anchor="end" font-weight="bold">N</text>
+<text x="316" y="367" text-anchor="start" font-weight="bold">1</text>
+<path d="M690 432H765V102H800" fill="none" stroke="#555" stroke-width="1.5"/>
+<text x="696" y="427" text-anchor="start" font-weight="bold">N</text>
+<text x="794" y="97" text-anchor="end" font-weight="bold">1</text>
+<path d="M800 602H725V102H690" fill="none" stroke="#555" stroke-width="1.5"/>
+<text x="794" y="597" text-anchor="end" font-weight="bold">N</text>
+<text x="696" y="97" text-anchor="start" font-weight="bold">1</text>
+<rect x="40" y="60" width="270" height="116" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M40 86h270" stroke="#333"/><text x="50" y="78" font-weight="bold" font-size="15">hospitals</text>
+<text x="50" y="104" fill="#B71C1C" font-size="11" font-weight="bold">PK</text><text x="76" y="104">hospital_id</text><text x="300" y="104" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="50" y="124" fill="#B71C1C" font-size="11" font-weight="bold">FK</text><text x="76" y="124">user_id</text><text x="300" y="124" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="50" y="144" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="76" y="144">name</text><text x="300" y="144" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="50" y="164" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="76" y="164">node_id</text><text x="300" y="164" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<rect x="40" y="330" width="270" height="196" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M40 356h270" stroke="#333"/><text x="50" y="348" font-weight="bold" font-size="15">requests</text>
+<text x="50" y="374" fill="#B71C1C" font-size="11" font-weight="bold">PK</text><text x="76" y="374">request_id</text><text x="300" y="374" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="50" y="394" fill="#B71C1C" font-size="11" font-weight="bold">FK</text><text x="76" y="394">hospital_id</text><text x="300" y="394" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="50" y="414" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="76" y="414">blood_group</text><text x="300" y="414" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="50" y="434" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="76" y="434">units</text><text x="300" y="434" text-anchor="end" fill="#666" font-size="11">INTEGER</text>
+<text x="50" y="454" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="76" y="454">urgency</text><text x="300" y="454" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="50" y="474" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="76" y="474">needed_date</text><text x="300" y="474" text-anchor="end" fill="#666" font-size="11">DATE</text>
+<text x="50" y="494" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="76" y="494">status</text><text x="300" y="494" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="50" y="514" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="76" y="514">created_at</text><text x="300" y="514" text-anchor="end" fill="#666" font-size="11">TIMESTAMP</text>
+<rect x="420" y="60" width="270" height="156" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M420 86h270" stroke="#333"/><text x="430" y="78" font-weight="bold" font-size="15">users</text>
+<text x="430" y="104" fill="#B71C1C" font-size="11" font-weight="bold">PK</text><text x="456" y="104">user_id</text><text x="680" y="104" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="430" y="124" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="124">email</text><text x="680" y="124" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="430" y="144" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="144">password_hash</text><text x="680" y="144" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="430" y="164" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="164">role</text><text x="680" y="164" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="430" y="184" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="184">is_active</text><text x="680" y="184" text-anchor="end" fill="#666" font-size="11">INTEGER</text>
+<text x="430" y="204" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="204">created_at</text><text x="680" y="204" text-anchor="end" fill="#666" font-size="11">TIMESTAMP</text>
+<rect x="420" y="330" width="270" height="216" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M420 356h270" stroke="#333"/><text x="430" y="348" font-weight="bold" font-size="15">matches</text>
+<text x="430" y="374" fill="#B71C1C" font-size="11" font-weight="bold">PK</text><text x="456" y="374">match_id</text><text x="680" y="374" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="430" y="394" fill="#B71C1C" font-size="11" font-weight="bold">FK</text><text x="456" y="394">request_id</text><text x="680" y="394" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="430" y="414" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="414">unit_no</text><text x="680" y="414" text-anchor="end" fill="#666" font-size="11">INTEGER</text>
+<text x="430" y="434" fill="#B71C1C" font-size="11" font-weight="bold">FK</text><text x="456" y="434">donor_id</text><text x="680" y="434" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="430" y="454" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="454">donation_date</text><text x="680" y="454" text-anchor="end" fill="#666" font-size="11">DATE</text>
+<text x="430" y="474" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="474">status</text><text x="680" y="474" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="430" y="494" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="494">algorithm</text><text x="680" y="494" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="430" y="514" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="514">travel_minutes</text><text x="680" y="514" text-anchor="end" fill="#666" font-size="11">REAL</text>
+<text x="430" y="534" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="534">created_at</text><text x="680" y="534" text-anchor="end" fill="#666" font-size="11">TIMESTAMP</text>
+<rect x="800" y="60" width="270" height="376" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M800 86h270" stroke="#333"/><text x="810" y="78" font-weight="bold" font-size="15">donors</text>
+<text x="810" y="104" fill="#B71C1C" font-size="11" font-weight="bold">PK</text><text x="836" y="104">donor_id</text><text x="1060" y="104" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="124" fill="#B71C1C" font-size="11" font-weight="bold">FK</text><text x="836" y="124">user_id</text><text x="1060" y="124" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="144" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="144">name</text><text x="1060" y="144" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="164" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="164">phone</text><text x="1060" y="164" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="184" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="184">gender</text><text x="1060" y="184" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="204" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="204">blood_group</text><text x="1060" y="204" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="224" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="224">age</text><text x="1060" y="224" text-anchor="end" fill="#666" font-size="11">INTEGER</text>
+<text x="810" y="244" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="244">weight_kg</text><text x="1060" y="244" text-anchor="end" fill="#666" font-size="11">INTEGER</text>
+<text x="810" y="264" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="264">health_eligible</text><text x="1060" y="264" text-anchor="end" fill="#666" font-size="11">INTEGER</text>
+<text x="810" y="284" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="284">district</text><text x="1060" y="284" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="304" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="304">area</text><text x="1060" y="304" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="324" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="324">node_id</text><text x="1060" y="324" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="344" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="344">last_donation_date</text><text x="1060" y="344" text-anchor="end" fill="#666" font-size="11">DATE</text>
+<text x="810" y="364" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="364">total_donations</text><text x="1060" y="364" text-anchor="end" fill="#666" font-size="11">INTEGER</text>
+<text x="810" y="384" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="384">is_available</text><text x="1060" y="384" text-anchor="end" fill="#666" font-size="11">INTEGER</text>
+<text x="810" y="404" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="404">available_days</text><text x="1060" y="404" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="424" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="424">willingness_score</text><text x="1060" y="424" text-anchor="end" fill="#666" font-size="11">REAL</text>
+<rect x="800" y="540" width="270" height="176" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M800 566h270" stroke="#333"/><text x="810" y="558" font-weight="bold" font-size="15">audit_log</text>
+<text x="810" y="584" fill="#B71C1C" font-size="11" font-weight="bold">PK</text><text x="836" y="584">log_id</text><text x="1060" y="584" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="604" fill="#B71C1C" font-size="11" font-weight="bold">FK</text><text x="836" y="604">user_id</text><text x="1060" y="604" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="624" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="624">action</text><text x="1060" y="624" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="644" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="644">entity</text><text x="1060" y="644" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="664" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="664">entity_id</text><text x="1060" y="664" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="684" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="684">details</text><text x="1060" y="684" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="704" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="704">created_at</text><text x="1060" y="704" text-anchor="end" fill="#666" font-size="11">TIMESTAMP</text>
+<rect x="40" y="640" width="270" height="76" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M40 666h270" stroke="#333"/><text x="50" y="658" font-weight="bold" font-size="15">settings</text>
+<text x="50" y="684" fill="#B71C1C" font-size="11" font-weight="bold">PK</text><text x="76" y="684">setting_key</text><text x="300" y="684" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="50" y="704" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="76" y="704">setting_value</text><text x="300" y="704" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="40" y="35" font-size="18" font-weight="bold">BloodConnect database schema</text></svg>

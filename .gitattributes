@@ -1,0 +1,4 @@
+# Keep LF everywhere, so data files are byte-identical on Windows and Linux.
+* text=auto eol=lf
+*.png binary
+*.pdf binary

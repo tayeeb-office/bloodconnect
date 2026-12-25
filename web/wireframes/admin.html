@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Wireframe: Admin</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><b>BloodConnect</b><nav><span class="on">Overview</span><span>Users</span><span>Rules</span><span>Algorithm comparison</span><span>Audit log</span><span>Admin</span></nav></header>
+<main>
+<div class="cards">
+  <div class="box"><b>911</b>donors</div><div class="box"><b>10</b>hospitals</div><div class="box"><b>80</b>open requests</div><div class="box"><b>134</b>units needed</div>
+</div>
+<div class="two">
+  <div class="box"><h2>Matching rules</h2>
+    <label>Days between donations<span class="field">120</span></label>
+    <label>Max travel time (minutes)<span class="field">60</span></label>
+    <label>Algorithm<span class="field">Plain backtracking &#9662;</span></label>
+    <span class="btn main">Save rules</span></div>
+  <div class="box"><h2>Users</h2>
+    <table><tr><th>Name</th><th>Role</th><th>Status</th><th></th></tr>
+    <tr><td>Demo Hospital Uttara</td><td>Hospital</td><td>Active</td><td>Edit &middot; Deactivate</td></tr>
+    <tr><td>Demo Donor 1</td><td>Donor</td><td>Active</td><td>Edit &middot; Deactivate</td></tr>
+    <tr><td>Demo Donor 2</td><td>Donor</td><td>Inactive</td><td>Edit &middot; Activate</td></tr></table></div>
+</div>
+<div class="box"><h2>Audit log</h2>
+  <table><tr><th>Time</th><th>User</th><th>Action</th><th>Details</th></tr>
+  <tr><td>01 Dec 10:42</td><td>Demo Hospital Dhanmondi</td><td>match_run</td><td>Request R001, 2 of 3 units matched</td></tr>
+  <tr><td>01 Dec 10:50</td><td>Demo Donor 1</td><td>donor_accepted</td><td>Request R001, unit 2</td></tr>
+  <tr><td>01 Dec 11:05</td><td>Admin</td><td>rule_changed</td><td>Max travel time 45 to 60</td></tr></table></div>
+</main>
+</body>
+</html>
