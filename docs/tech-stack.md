@@ -19,7 +19,7 @@
 
 From the [Render docs](https://render.com/docs/free), checked 25 December 2026:
 
-- The site sleeps after 15 minutes without visitors, and waking it takes **about one minute**. Our plan said 30 to 50 seconds. Open the site a few minutes before the demo.
+- The site sleeps after 15 minutes without visitors, and waking it takes **about one minute**. Open the site a few minutes before the demo.
 - A free PostgreSQL database **expires 30 days after it is created**. Create it close to the demo date, not at the start of the 50% stage.
 - Files saved on a free service are lost on restart, so SQLite cannot be the online database.
 
