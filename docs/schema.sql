@@ -19,7 +19,7 @@ CREATE TABLE hospitals (
 
 CREATE TABLE donors (
     donor_id           TEXT PRIMARY KEY,
-    user_id            TEXT UNIQUE REFERENCES users (user_id),  -- empty for seeded donors with no login
+    user_id            TEXT UNIQUE REFERENCES users (user_id),  -- empty when there is no login (added by admin or seed)
     name               TEXT NOT NULL,
     phone              TEXT,                     -- API shows it masked until the donor accepts
     gender             TEXT CHECK (gender IN ('M', 'F')),
@@ -34,7 +34,9 @@ CREATE TABLE donors (
     total_donations    INTEGER NOT NULL DEFAULT 0,
     is_available       INTEGER NOT NULL DEFAULT 1 CHECK (is_available IN (0, 1)),
     available_days     TEXT NOT NULL DEFAULT 'any_day' CHECK (available_days IN ('any_day', 'weekdays', 'weekends')),
-    willingness_score  REAL                      -- filled by the ML model at the 50% stage
+    willingness_score  REAL,                     -- filled by the ML model at the 50% stage
+    approval_status    TEXT NOT NULL DEFAULT 'pending' CHECK (approval_status IN ('pending', 'approved', 'rejected')),
+    added_by           TEXT NOT NULL DEFAULT 'volunteer' CHECK (added_by IN ('volunteer', 'admin', 'seed'))
 );
 
 CREATE TABLE requests (
@@ -72,7 +74,7 @@ CREATE UNIQUE INDEX one_donor_per_unit ON matches (request_id, unit_no)
 CREATE TABLE audit_log (
     log_id        TEXT PRIMARY KEY,
     user_id       TEXT REFERENCES users (user_id),
-    action        TEXT NOT NULL,                 -- for example 'match_run', 'donor_accepted'
+    action        TEXT NOT NULL,                 -- for example 'match_run', 'donor_approved'
     entity        TEXT,
     entity_id     TEXT,
     details       TEXT,

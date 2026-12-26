@@ -27,6 +27,8 @@ def to_donor(row: dict) -> Donor:
         health_eligible=row["health_eligible"] == "1",
         last_donation_date=date.fromisoformat(last) if last else None,
         available_days=row["available_days"], area=row["area"], node_id=row.get("node_id") or None,
+        # The CSV datasets have no such column: seeded donors count as approved.
+        approved=row.get("approval_status", "approved") == "approved",
     )
 
 

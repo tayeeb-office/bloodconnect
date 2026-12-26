@@ -17,12 +17,19 @@
     <table><tr><th>Name</th><th>Role</th><th>Status</th><th></th></tr>
     <tr><td>Demo Hospital Uttara</td><td>Hospital</td><td>Active</td><td>Edit &middot; Deactivate</td></tr>
     <tr><td>Demo Donor 1</td><td>Donor</td><td>Active</td><td>Edit &middot; Deactivate</td></tr>
-    <tr><td>Demo Donor 2</td><td>Donor</td><td>Inactive</td><td>Edit &middot; Activate</td></tr></table></div>
+    <tr><td>Demo Donor 2</td><td>Donor</td><td>Inactive</td><td>Edit &middot; Activate</td></tr></table>
+    <p><span class="btn main">+ Add donor</span></p><p class="note">A donor added by the admin is approved at once.</p></div>
 </div>
+<div class="box"><h2>New volunteers waiting for approval</h2>
+  <table><tr><th>Name</th><th>Group</th><th>Area</th><th>Age</th><th>Last donation</th><th></th></tr>
+  <tr><td>Demo Volunteer 1</td><td>O-</td><td>Mirpur</td><td>25</td><td>Never</td><td><span class="btn main">Approve</span> <span class="btn">Reject</span></td></tr>
+  <tr><td>Demo Volunteer 2</td><td>B+</td><td>Uttara</td><td>31</td><td>10 Jun 2026</td><td><span class="btn main">Approve</span> <span class="btn">Reject</span></td></tr></table>
+  <p class="note">A volunteer is not used in matching until approved.</p></div>
 <div class="box"><h2>Audit log</h2>
   <table><tr><th>Time</th><th>User</th><th>Action</th><th>Details</th></tr>
   <tr><td>01 Dec 10:42</td><td>Demo Hospital Dhanmondi</td><td>match_run</td><td>Request R001, 2 of 3 units matched</td></tr>
   <tr><td>01 Dec 10:50</td><td>Demo Donor 1</td><td>donor_accepted</td><td>Request R001, unit 2</td></tr>
+  <tr><td>01 Dec 10:58</td><td>Admin</td><td>donor_approved</td><td>Demo Volunteer 3</td></tr>
   <tr><td>01 Dec 11:05</td><td>Admin</td><td>rule_changed</td><td>Max travel time 45 to 60</td></tr></table></div>
 </main>
 </body>

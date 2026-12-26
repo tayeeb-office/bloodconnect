@@ -15,6 +15,11 @@ WEEKEND = {4, 5}  # Bangladesh weekend: Friday, Saturday (Monday = 0)
 
 
 # --- unary: donor vs request ----------------------------------------------
+def approved_by_admin(donor: Donor, request: Request, hospital: Hospital, rules: Rules) -> bool:
+    """A new volunteer is not used until an admin approves the registration."""
+    return donor.approved
+
+
 def blood_compatible(donor: Donor, request: Request, hospital: Hospital, rules: Rules) -> bool:
     return is_compatible(donor.blood_group, request.blood_group)
 
@@ -50,6 +55,7 @@ def within_travel_time(donor: Donor, request: Request, hospital: Hospital, rules
 
 
 UNARY_CONSTRAINTS = (
+    ("not approved by admin", approved_by_admin),
     ("blood group not compatible", blood_compatible),
     ("not healthy enough to donate", healthy),
     ("donated too recently", donation_gap),

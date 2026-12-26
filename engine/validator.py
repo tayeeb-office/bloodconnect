@@ -43,6 +43,9 @@ def validate(assignment, donor_rows, request_rows, gap_days=120, check_available
             problems.append(f"{where}: unit was given two donors")
         seen_units.add((request_id, unit_no))
 
+        if donor.get("approval_status", "approved") != "approved":
+            problems.append(f"{where}: donor is not approved by admin")
+
         # Red cells are safe if the donor has no antigen that the patient lacks.
         if not _antigens(donor["blood_group"]) <= _antigens(request["blood_group"]):
             problems.append(f"{where}: {donor['blood_group']} cannot be given to {request['blood_group']}")

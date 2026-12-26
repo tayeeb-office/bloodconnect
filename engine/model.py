@@ -24,6 +24,7 @@ class Donor:
     available_days: str                  # any_day | weekdays | weekends
     area: str = ""
     node_id: Optional[str] = None        # node in the Dhaka graph, None = location unknown
+    approved: bool = True                # False until an admin accepts a new volunteer
 
 
 @dataclass(frozen=True)

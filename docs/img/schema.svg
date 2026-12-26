@@ -48,7 +48,7 @@
 <text x="430" y="494" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="494">algorithm</text><text x="680" y="494" text-anchor="end" fill="#666" font-size="11">TEXT</text>
 <text x="430" y="514" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="514">travel_minutes</text><text x="680" y="514" text-anchor="end" fill="#666" font-size="11">REAL</text>
 <text x="430" y="534" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="456" y="534">created_at</text><text x="680" y="534" text-anchor="end" fill="#666" font-size="11">TIMESTAMP</text>
-<rect x="800" y="60" width="270" height="376" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M800 86h270" stroke="#333"/><text x="810" y="78" font-weight="bold" font-size="15">donors</text>
+<rect x="800" y="60" width="270" height="416" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M800 86h270" stroke="#333"/><text x="810" y="78" font-weight="bold" font-size="15">donors</text>
 <text x="810" y="104" fill="#B71C1C" font-size="11" font-weight="bold">PK</text><text x="836" y="104">donor_id</text><text x="1060" y="104" text-anchor="end" fill="#666" font-size="11">TEXT</text>
 <text x="810" y="124" fill="#B71C1C" font-size="11" font-weight="bold">FK</text><text x="836" y="124">user_id</text><text x="1060" y="124" text-anchor="end" fill="#666" font-size="11">TEXT</text>
 <text x="810" y="144" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="144">name</text><text x="1060" y="144" text-anchor="end" fill="#666" font-size="11">TEXT</text>
@@ -66,6 +66,8 @@
 <text x="810" y="384" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="384">is_available</text><text x="1060" y="384" text-anchor="end" fill="#666" font-size="11">INTEGER</text>
 <text x="810" y="404" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="404">available_days</text><text x="1060" y="404" text-anchor="end" fill="#666" font-size="11">TEXT</text>
 <text x="810" y="424" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="424">willingness_score</text><text x="1060" y="424" text-anchor="end" fill="#666" font-size="11">REAL</text>
+<text x="810" y="444" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="444">approval_status</text><text x="1060" y="444" text-anchor="end" fill="#666" font-size="11">TEXT</text>
+<text x="810" y="464" fill="#B71C1C" font-size="11" font-weight="bold"></text><text x="836" y="464">added_by</text><text x="1060" y="464" text-anchor="end" fill="#666" font-size="11">TEXT</text>
 <rect x="800" y="540" width="270" height="176" rx="5" fill="#fff" stroke="#333" stroke-width="1.5"/><path d="M800 566h270" stroke="#333"/><text x="810" y="558" font-weight="bold" font-size="15">audit_log</text>
 <text x="810" y="584" fill="#B71C1C" font-size="11" font-weight="bold">PK</text><text x="836" y="584">log_id</text><text x="1060" y="584" text-anchor="end" fill="#666" font-size="11">TEXT</text>
 <text x="810" y="604" fill="#B71C1C" font-size="11" font-weight="bold">FK</text><text x="836" y="604">user_id</text><text x="1060" y="604" text-anchor="end" fill="#666" font-size="11">TEXT</text>
