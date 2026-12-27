@@ -5,9 +5,11 @@ This is the baseline that AC-3, MRV and forward checking will be compared with.
 from __future__ import annotations
 
 import time
+from collections import Counter
 from dataclasses import dataclass, field
+from typing import Optional
 
-from engine.constraints import can_share_donor
+from engine.constraints import shared_donor_conflict
 from engine.model import Donor, Problem, Variable
 
 SOLVED = "solved"              # every unit that has at least one donor got one
@@ -22,6 +24,10 @@ class Result:
     unmatched: dict[Variable, str] = field(default_factory=dict)   # unit -> reason
     steps: int = 0                              # donors tried
     backtracks: int = 0                         # assignments undone
+    # Rule violations the search blocked: a donor was tried, but this rule said no.
+    blocked: Counter[str] = field(default_factory=Counter)          # rule -> times
+    # Units that ran out of donors, so the search had to go back.
+    dead_ends: Counter[Variable] = field(default_factory=Counter)   # unit -> times
     seconds: float = 0.0
 
 
@@ -43,12 +49,13 @@ def solve(problem: Problem, max_steps: int = 200_000) -> Result:
 
     current: dict[Variable, Donor] = {}
 
-    def consistent(variable: Variable, donor: Donor) -> bool:
-        return all(
-            can_share_donor(variable, other, problem.rules)
-            for other, used in current.items()
-            if used.donor_id == donor.donor_id
-        )
+    def broken_rule(variable: Variable, donor: Donor) -> Optional[str]:
+        for other, used in current.items():
+            if used.donor_id == donor.donor_id:
+                rule = shared_donor_conflict(variable, other, problem.rules)
+                if rule is not None:
+                    return rule
+        return None
 
     def backtrack(index: int) -> bool:
         if len(current) > len(result.assignment):
@@ -60,12 +67,16 @@ def solve(problem: Problem, max_steps: int = 200_000) -> Result:
             if result.steps >= max_steps:
                 raise _StepLimitReached
             result.steps += 1
-            if consistent(variable, donor):
-                current[variable] = donor
-                if backtrack(index + 1):
-                    return True
-                del current[variable]
-                result.backtracks += 1
+            rule = broken_rule(variable, donor)
+            if rule is not None:
+                result.blocked[rule] += 1
+                continue
+            current[variable] = donor
+            if backtrack(index + 1):
+                return True
+            del current[variable]
+            result.backtracks += 1
+        result.dead_ends[variable] += 1
         return False
 
     try:

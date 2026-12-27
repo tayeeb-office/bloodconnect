@@ -1,0 +1,63 @@
+donor_id,name,gender,blood_group,district,area,phone_1,phone_2,also_stays_in,reported_unreachable,age,weight_kg,health_issue,health_eligible,total_donations,last_donation_date,days_since_last_donation,months_since_first_donation,eligible_now,available_days,preferred_time,max_travel_km,past_requests,past_accepted,response_rate,will_donate,node_id
+D0011,Sakib Hasan,M,A+,Dhaka,Bangla Motor,017XX-XXX300,,,0,24,70,none,1,2,2026-09-30,62,12,0,weekdays,any_time,25,7,3,0.43,0,N35
+D0032,Sumaiya Begum,F,A+,Dhaka,Hajaribag,016XX-XXX003,,,0,24,59,none,1,2,2026-09-18,74,17,0,weekends,any_time,5,4,1,0.25,0,N32
+D0034,Ehsan Ahmed,M,A+,Dhaka,Jatrabari,018XX-XXX305,,,0,21,50,none,1,1,2026-09-07,85,12,0,weekdays,any_time,5,2,0,0.0,0,N52
+D0071,Anik Alam,M,A+,Dhaka,Mirpur 13,015XX-XXX209,,,0,39,64,none,1,3,2026-08-18,105,15,0,any_day,evening,15,3,2,0.67,0,N18
+D0076,Anik Hossain,M,A+,Dhaka,Moghbazar,015XX-XXX902,,Brahmanbaria,0,35,72,none,1,4,2026-05-01,214,35,1,any_day,evening,25,2,0,0.0,1,N37
+D0085,Rafiq Rahman,M,A+,Dhaka,New Eskaton,015XX-XXX789,,,1,23,66,none,1,2,2026-04-20,225,25,1,any_day,any_time,3,3,0,0.0,0,N35
+D0096,Tahmid Hasan,M,A+,Dhaka,Tejgaon,018XX-XXX884,,,0,25,60,none,1,5,2026-09-30,62,44,0,any_day,any_time,10,1,1,1.0,0,N36
+D0099,Rifat Karim,M,A+,Dhaka,Uttara,016XX-XXX358,,,0,29,81,none,1,3,2026-10-08,54,16,0,weekends,any_time,3,0,0,,0,N02
+D0108,Sabbir Hasan,M,A+,Dhaka,Uttara,019XX-XXX551,,,0,24,69,none,1,2,2026-09-14,78,11,0,any_day,any_time,10,1,0,0.0,0,N02
+D0112,Fardin Hasan,M,A+,Dhaka,Uttara (Sector 10),015XX-XXX567,,,0,26,72,low_hemoglobin,0,4,2025-09-20,437,41,0,weekdays,morning,5,3,1,0.33,0,N03
+D0113,Lamia Begum,F,A+,Dhaka,Uttara (Sector 14),018XX-XXX766,,,0,24,47,none,0,0,,-1,0,0,any_day,any_time,15,3,1,0.33,0,N03
+D0116,Nahid Talukder,M,A+,Dhaka,Mirpur,018XX-XXX329,,,0,24,43,none,0,3,2026-06-23,161,17,0,any_day,any_time,5,3,1,0.33,0,N18
+D0168,Asif Sarkar,M,A+,Gazipur,Unknown,019XX-XXX251,,,0,24,82,none,1,3,2026-05-27,188,24,1,weekends,any_time,25,7,5,0.71,0,N58
+D0171,Ehsan Roy,M,A+,Gazipur,Unknown,015XX-XXX186,016XX-XXX217,,0,22,56,none,1,2,2026-01-31,304,28,1,weekdays,any_time,15,4,2,0.5,1,N58
+D0234,Afsana Bhuiyan,F,A-,Dhaka,Baridhara DOHS,015XX-XXX340,,,0,37,60,none,1,1,2026-11-04,27,7,0,weekdays,evening,10,3,2,0.67,0,N07
+D0240,Asif Talukder,M,A-,Dhaka,Khilkhet,019XX-XXX102,,,0,27,53,none,1,3,2026-06-26,158,28,1,weekends,evening,15,4,1,0.25,0,N06
+D0241,Mahmud Khan,M,A-,Dhaka,Lalmatia,017XX-XXX932,,,0,33,62,none,1,5,2026-07-23,131,43,1,any_day,night,3,1,1,1.0,1,N29
+D0248,Tasnim Ahmed,F,A-,Dhaka,Rampura,016XX-XXX170,,,0,23,47,none,0,2,2026-02-21,283,24,0,weekdays,evening,3,2,1,0.5,0,N39
+D0286,Ashik Mia,M,A-,Narayanganj,Unknown,018XX-XXX367,,,0,26,66,none,1,2,2026-07-26,128,17,1,any_day,any_time,15,6,5,0.83,1,N60
+D0302,Tamim Ahmed,M,B+,Dhaka,Banasree,018XX-XXX931,,,0,25,46,none,0,3,2026-09-04,88,16,0,weekends,morning,10,2,2,1.0,0,N40
+D0311,Hasib Sarkar,M,B+,Dhaka,Dhaka university,014XX-XXX703,,,0,23,58,none,1,2,2026-02-13,291,20,1,weekdays,evening,5,4,1,0.25,0,N47
+D0312,Sakib Islam,M,B+,Dhaka,Dhaka university,019XX-XXX087,,,0,24,64,low_hemoglobin,0,1,2025-11-27,369,15,0,weekends,morning,15,1,1,1.0,0,N47
+D0318,Arif Karim,M,B+,Dhaka,Dhanmondi (Panthapath),018XX-XXX493,,,0,26,59,recent_illness,0,1,2026-02-22,282,13,0,any_day,any_time,25,1,1,1.0,0,N33
+D0319,Tania Ahmed,F,B+,Dhaka,Dhanmondi (Zigatola),019XX-XXX569,,,0,29,40,none,0,2,2025-10-25,402,28,0,weekdays,evening,10,6,0,0.0,0,N31
+D0321,Shahriar Bhuiyan,M,B+,Dhaka,Dhanmondi (Zigatola),019XX-XXX636,,,0,33,61,none,1,1,2026-11-04,27,7,0,any_day,night,5,1,0,0.0,0,N31
+D0337,Fariha Roy,F,B+,Dhaka,Keranigonj,014XX-XXX132,,,0,27,55,none,1,1,2026-08-24,99,6,0,weekends,any_time,15,4,1,0.25,0,N56
+D0343,Tahmid Chowdhury,M,B+,Dhaka,Khilkhet,017XX-XXX471,,,0,25,75,none,1,1,2026-06-13,171,10,1,weekends,evening,5,0,0,,0,N06
+D0352,Shahriar Talukder,M,B+,Dhaka,Mirpur,017XX-XXX459,,,0,26,70,none,1,0,,-1,0,1,weekends,evening,10,5,3,0.6,0,N18
+D0364,Rakib Rahman,M,B+,Dhaka,Mirpur 14,018XX-XXX448,,,0,34,57,low_hemoglobin,0,3,2026-05-28,187,32,0,weekdays,evening,5,2,2,1.0,0,N21
+D0372,Nahid Hossain,M,B+,Dhaka,Mohammadpur,018XX-XXX960,,,0,25,71,none,1,0,,-1,0,1,any_day,evening,5,2,2,1.0,0,N27
+D0385,Rakib Khan,M,B+,Dhaka,Rampura,017XX-XXX244,,,0,34,87,none,1,4,2026-05-22,193,27,1,weekends,evening,5,1,0,0.0,0,N39
+D0390,Afsana Akter,F,B+,Dhaka,"Taltola , Dakkhin Khan",019XX-XXX380,,,0,25,58,none,1,1,2025-11-10,386,17,1,weekends,any_time,15,3,0,0.0,0,N05
+D0398,Rumana Rahman,F,B+,Dhaka,Uttara,019XX-XXX483,,,0,23,58,none,1,2,2026-02-19,285,24,1,weekends,evening,3,5,4,0.8,0,N02
+D0512,Afsana Begum,F,B-,Dhaka,Kallyanpur,015XX-XXX491,,,0,25,56,recent_illness,0,0,,-1,0,0,weekends,night,10,1,0,0.0,0,N24
+D0517,Jannatul Roy,F,B-,Dhaka,Moghbazar (Wireless),014XX-XXX847,,,0,31,55,none,1,1,2026-06-03,181,14,1,any_day,night,3,5,3,0.6,1,N37
+D0518,Fardin Bhuiyan,M,B-,Dhaka,Moghbazar (Wireless),015XX-XXX140,,,0,34,66,none,1,6,2025-02-02,667,40,1,weekends,morning,3,7,2,0.29,0,N37
+D0519,Raisa Akter,F,B-,Dhaka,Mohammadpur,014XX-XXX248,,,0,28,52,recent_illness,0,0,,-1,0,0,any_day,any_time,5,1,0,0.0,0,N27
+D0523,Tamim Roy,M,B-,Dhaka,Uttara,018XX-XXX204,019XX-XXX987,,0,23,53,none,1,2,2026-03-10,266,17,1,any_day,any_time,10,3,1,0.33,1,N02
+D0612,Tahsin Karim,F,AB+,Dhaka,Rampura,017XX-XXX258,019XX-XXX362,Tangail,0,23,58,none,1,3,2026-08-19,104,18,0,any_day,evening,10,4,2,0.5,0,N39
+D0622,Anik Chowdhury,M,AB+,Dhaka,Jatrabari,019XX-XXX322,,,0,23,65,none,1,1,2026-06-30,154,10,1,any_day,night,10,2,0,0.0,0,N52
+D0639,Sharmin Siddique,F,AB+,Gazipur,Tongi,019XX-XXX394,,,0,32,71,none,1,1,2026-06-08,176,9,1,weekends,morning,3,2,1,0.5,0,N57
+D0640,Lamia Begum,F,AB+,Gazipur,Unknown,019XX-XXX086,,,0,26,55,none,1,1,2025-11-19,377,17,1,weekends,morning,15,1,1,1.0,0,N58
+D0664,Tanvir Siddique,M,AB-,Dhaka,Khilgaon,017XX-XXX660,,,0,28,71,none,1,0,,-1,0,1,weekends,night,3,5,3,0.6,0,N41
+D0668,Riyad Hasan,M,AB-,Dhaka,Uttara,015XX-XXX400,,,0,21,73,recent_illness,0,0,,-1,0,0,any_day,evening,15,2,1,0.5,0,N02
+D0689,Hasib Chowdhury,M,O+,Dhaka,Uttara,018XX-XXX144,,,0,24,62,none,1,1,2026-06-16,168,14,1,weekends,any_time,10,1,0,0.0,1,N02
+D0696,Jubayer Roy,M,O+,Dhaka,Mirpur,018XX-XXX860,,,0,23,59,none,1,2,2026-09-01,91,12,0,weekends,morning,10,2,2,1.0,0,N18
+D0698,Shuvo Hasan,M,O+,Dhaka,Mirpur,013XX-XXX281,,,0,28,54,none,1,1,2025-11-30,366,19,1,any_day,morning,10,4,3,0.75,0,N18
+D0699,Sumaiya Uddin,F,O+,Dhaka,Mirpur 1,019XX-XXX468,,,0,30,54,none,1,2,2026-01-18,317,19,1,weekends,evening,5,3,2,0.67,1,N16
+D0704,Shuvo Hasan,M,O+,Dhaka,Mirpur 14,019XX-XXX033,,,0,24,61,none,1,3,2026-03-05,271,24,1,any_day,any_time,10,4,2,0.5,1,N21
+D0714,Fardin Hossain,M,O+,Dhaka,Mohammadpur,019XX-XXX135,,,0,24,59,low_hemoglobin,0,1,2025-10-04,423,19,0,any_day,morning,10,2,0,0.0,0,N27
+D0734,Ehsan Ahmed,M,O+,Dhaka,DMC,016XX-XXX710,,,0,23,78,none,1,1,2026-09-06,86,7,0,weekends,evening,15,0,0,,0,N49
+D0743,Siam Talukder,M,O+,Dhaka,Khilkhet,016XX-XXX359,,,0,30,63,none,1,2,2025-09-05,452,26,1,weekends,evening,3,5,5,1.0,0,N06
+D0747,Fahim Uddin,M,O+,Dhaka,Notun bazar,017XX-XXX621,,,0,25,62,none,1,3,2026-01-21,314,37,1,weekends,any_time,15,2,1,0.5,0,N09
+D0758,Sadia Uddin,F,O+,Dhaka,Jatrabari,017XX-XXX943,,,0,35,47,none,0,0,,-1,0,0,weekdays,evening,5,4,2,0.5,0,N52
+D0764,Nayeem Hasan,M,O+,Dhaka,Tikatuli,016XX-XXX975,,,0,35,59,none,1,2,2026-04-15,230,17,1,any_day,evening,10,5,1,0.2,0,N51
+D0806,Rakib Bhuiyan,M,O+,Savar,Unknown,013XX-XXX473,,,0,24,54,none,1,5,2026-01-09,326,39,1,any_day,any_time,5,1,1,1.0,1,N59
+D0811,Sakib Hasan,M,O+,Savar,Unknown,014XX-XXX924,,,0,31,46,none,0,1,2026-01-24,311,13,0,any_day,night,10,0,0,,0,N59
+D0826,Rakib Talukder,M,O+,Narayanganj,Unknown,014XX-XXX102,,,0,30,75,low_hemoglobin,0,2,2025-11-19,377,28,0,weekends,evening,5,3,0,0.0,0,N60
+D0872,Tamim Hasan,M,O-,Dhaka,Bashundhara R/A,016XX-XXX916,,,0,27,54,none,1,1,2026-10-06,56,11,0,weekends,evening,25,1,1,1.0,0,N08
+D0873,Mizan Islam,M,O-,Dhaka,Cantonment,017XX-XXX396,,,0,33,59,none,1,4,2024-09-18,804,61,1,weekdays,any_time,3,3,3,1.0,0,N15
+D0877,Sakib Ahmed,M,O-,Dhaka,Mirpur,018XX-XXX352,,,0,22,66,none,1,2,2025-05-07,573,34,1,any_day,any_time,3,1,0,0.0,0,N18
+D0881,Farzana Sultana,F,O-,Dhaka,Shonir Akhra,017XX-XXX584,,,0,32,46,none,0,1,2026-10-12,50,7,0,any_day,morning,5,2,0,0.0,0,N53

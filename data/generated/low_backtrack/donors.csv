@@ -1,0 +1,31 @@
+donor_id,name,gender,blood_group,district,area,phone_1,phone_2,also_stays_in,reported_unreachable,age,weight_kg,health_issue,health_eligible,total_donations,last_donation_date,days_since_last_donation,months_since_first_donation,eligible_now,available_days,preferred_time,max_travel_km,past_requests,past_accepted,response_rate,will_donate,node_id
+D0003,Rasel Islam,M,A+,Dhaka,Azimpur,016XX-XXX032,,,0,29,65,none,1,1,2025-09-19,438,21,1,weekdays,any_time,10,1,0,0.0,1,N48
+D0011,Sakib Hasan,M,A+,Dhaka,Bangla Motor,017XX-XXX300,,,0,24,70,none,1,2,2026-09-30,62,12,0,weekdays,any_time,25,7,3,0.43,0,N35
+D0034,Ehsan Ahmed,M,A+,Dhaka,Jatrabari,018XX-XXX305,,,0,21,50,none,1,1,2026-09-07,85,12,0,weekdays,any_time,5,2,0,0.0,0,N52
+D0046,Rasel Hasan,M,A+,Dhaka,Khilkhet,014XX-XXX007,,,0,22,78,none,1,2,2025-11-07,389,28,1,any_day,morning,5,0,0,,0,N06
+D0097,Imran Hasan,M,A+,Dhaka,Tejgaon,014XX-XXX806,,,0,28,68,none,1,4,2026-03-23,253,23,1,any_day,morning,10,4,3,0.75,0,N36
+D0106,Jubayer Alam,M,A+,Dhaka,Uttara,017XX-XXX523,,,0,27,63,recent_illness,0,1,2025-12-02,364,19,0,any_day,evening,10,5,4,0.8,0,N02
+D0110,Nahid Alam,M,A+,Dhaka,Uttara,015XX-XXX679,,,0,24,54,none,1,1,2026-09-26,66,8,0,weekdays,any_time,5,3,0,0.0,0,N02
+D0238,Mehedi Hasan,M,A-,Dhaka,Karwan Bazar,018XX-XXX811,,,0,22,61,none,1,0,,-1,0,1,weekdays,any_time,5,2,2,1.0,0,N35
+D0286,Ashik Mia,M,A-,Narayanganj,Unknown,018XX-XXX367,,,0,26,66,none,1,2,2026-07-26,128,17,1,any_day,any_time,15,6,5,0.83,1,N60
+D0325,Raisa Hossain,F,B+,Dhaka,Farmgate,018XX-XXX410,,,0,26,50,none,1,0,,-1,0,1,any_day,any_time,5,3,3,1.0,0,N34
+D0345,Raisa Begum,F,B+,Dhaka,Khilkhet,016XX-XXX536,,,0,31,55,none,1,4,2025-09-11,446,44,1,any_day,evening,15,4,4,1.0,1,N06
+D0383,Farzana Khan,F,B+,Dhaka,Rajarbag,016XX-XXX373,,Cox,0,34,51,recent_illness,0,1,2025-06-15,534,23,0,weekends,evening,15,2,0,0.0,0,N45
+D0396,Tania Islam,F,B+,Dhaka,Uttara,014XX-XXX028,,,0,24,51,none,1,3,2026-05-11,204,23,1,weekdays,morning,3,4,3,0.75,1,N02
+D0397,Rifat Ahmed,M,B+,Dhaka,Uttara,018XX-XXX665,015XX-XXX810,,0,31,70,none,1,5,2025-05-01,579,42,1,any_day,morning,10,1,1,1.0,1,N02
+D0515,Shuvo Hossain,M,B-,Dhaka,Mirpur 12,013XX-XXX294,,,0,28,74,none,1,3,2026-05-06,209,21,1,any_day,night,10,6,3,0.5,1,N20
+D0523,Tamim Roy,M,B-,Dhaka,Uttara,018XX-XXX204,019XX-XXX987,,0,23,53,none,1,2,2026-03-10,266,17,1,any_day,any_time,10,3,1,0.33,1,N02
+D0616,Tamim Bhuiyan,M,AB+,Dhaka,Tejgaon I/A,013XX-XXX652,,,0,27,60,none,1,7,2026-03-08,268,33,1,weekends,any_time,5,2,0,0.0,1,N36
+D0690,Nahid Hasan,M,O+,Dhaka,Uttara,014XX-XXX588,,,0,24,65,none,1,2,2026-08-23,100,15,0,any_day,evening,5,3,2,0.67,0,N02
+D0704,Shuvo Hasan,M,O+,Dhaka,Mirpur 14,019XX-XXX033,,,0,24,61,none,1,3,2026-03-05,271,24,1,any_day,any_time,10,4,2,0.5,1,N21
+D0736,Mahmud Ahmed,M,O+,Dhaka,Nilkhet,015XX-XXX376,,,0,24,60,none,1,2,2026-08-26,97,16,0,any_day,evening,10,6,6,1.0,0,N48
+D0738,Mizan Hossain,M,O+,Dhaka,Bosila,018XX-XXX146,,,0,22,78,none,1,2,2026-06-07,177,15,1,weekdays,evening,10,1,1,1.0,0,N28
+D0739,Nusrat Talukder,F,O+,Dhaka,Gulshan,017XX-XXX665,,,0,29,56,none,1,2,2025-10-12,415,21,1,any_day,any_time,3,1,0,0.0,0,N11
+D0747,Fahim Uddin,M,O+,Dhaka,Notun bazar,017XX-XXX621,,,0,25,62,none,1,3,2026-01-21,314,37,1,weekends,any_time,15,2,1,0.5,0,N09
+D0749,Tamim Hasan,M,O+,Dhaka,Mohakhali,016XX-XXX115,,,0,26,70,none,1,1,2026-06-20,164,11,1,any_day,night,5,4,1,0.25,0,N14
+D0755,Shuvo Das,M,O+,Dhaka,Sonirakhra,018XX-XXX729,,,0,22,81,none,1,1,2026-08-22,101,9,0,any_day,any_time,5,1,0,0.0,0,N53
+D0759,Mim Begum,F,O+,Dhaka,Jatrabari,017XX-XXX334,,,0,22,55,none,1,0,,-1,0,1,weekends,morning,5,4,3,0.75,0,N52
+D0761,Tanvir Hasan,M,O+,Dhaka,Jatrabari,014XX-XXX088,,,0,28,69,low_hemoglobin,0,2,2026-09-16,76,9,0,any_day,evening,15,4,3,0.75,0,N52
+D0815,Mehedi Hasan,M,O+,Gazipur,Tongi,018XX-XXX436,,,0,29,71,none,1,2,2026-08-16,107,18,0,any_day,evening,3,3,3,1.0,0,N57
+D0817,Tahsin Siddique,F,O+,Gazipur,Joydebpur,017XX-XXX251,018XX-XXX302,,0,23,47,none,0,1,2026-05-03,212,12,0,any_day,morning,5,2,1,0.5,0,N58
+D0878,Shahriar Hasan,M,O-,Dhaka,Mirpur 10,017XX-XXX232,,,0,26,65,none,1,4,2026-03-28,248,32,1,weekends,any_time,15,2,1,0.5,0,N18

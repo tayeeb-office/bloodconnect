@@ -14,6 +14,8 @@ python run_demo.py            # small dataset: 14 units
 python run_demo.py medium     # 52 units
 python run_demo.py large      # 134 units, all 911 donors
 python run_demo.py tight      # too few donors: plain backtracking gets stuck
+python run_demo.py all        # compare all 10 datasets in one table
+python run_demo.py all --csv results.csv   # also save the table for Excel
 python run_registration_demo.py   # volunteer registers -> admin approves -> matched
 ```
 
@@ -35,9 +37,33 @@ Rebuild the data (you get exactly the same files every time):
 
 ```
 python astar/area_map.py      # area name -> graph node
-python data/seed.py           # small / medium / large / tight datasets
+python data/seed.py           # all 10 datasets
 python data/seed.py --check   # only compare, change nothing
 ```
+
+## Datasets for watching violations and backtracks
+
+Result of `python run_demo.py all`, plain backtracking with a limit of 200,000 steps:
+
+| Dataset | What it shows | Matched | Steps | Backtracks | Blocked | Violations |
+|---|---|---|---|---|---|---|
+| `small` | normal case | 14 / 14 | 56 | 0 | 42 | 0 |
+| `medium` | normal case | 52 / 52 | 333 | 0 | 281 | 0 |
+| `large` | all 911 donors | 134 / 134 | 2,188 | 0 | 2,054 | 0 |
+| `tight` | too few donors (27 is the most possible) | 26 / 39 | 200,000 | 13,503 | 186,474 | 0 |
+| `low_backtrack` | full match after a few backtracks | 12 / 12 | 305 | 28 | 265 | 0 |
+| `high_backtrack` | same size, but thousands of backtracks | 12 / 12 | 138,489 | 17,358 | 121,119 | 0 |
+| `rare_blood` | many O-, A-, B-, AB- patients, few such donors | 11 / 21 | 45,526 | 12,716 | 32,810 | 0 |
+| `critical_day` | every request is critical, all on one day. A full match exists but is not found in time | 27 / 28 | 200,000 | 12,388 | 187,585 | 0 |
+| `recent_donors` | 60 of 80 donors gave blood in the last 120 days | 10 / 14 | 12,147 | 2,082 | 10,065 | 0 |
+| `impossible` | no O- donor at all, so 5 units can never be matched | 17 / 22 | 87 | 0 | 70 | 0 |
+
+- **Blocked:** rule violations the search tried and stopped (same donor twice on one day, or again within 120 days).
+- **Violations:** broken rules in the final match, counted by the separate validator. This must always be 0.
+- When no full match exists, plain backtracking keeps the best partial match it met. That is not always the largest one possible: in `rare_blood` 12 units are possible, but it kept 11.
+- The random draw of the last six was chosen on purpose so that each one shows its case clearly. They are test cases, not a measure of how often this happens in real life.
+
+`python run_demo.py <name>` also lists which rule blocked how many times and which units got the search stuck.
 
 ## Folders
 
@@ -49,7 +75,7 @@ python data/seed.py --check   # only compare, change nothing
 | `astar/` | 60 Dhaka area nodes and area mapping | Nodes done, roads and A* at 50% |
 | `notebooks/` | Donor data exploration | Done |
 | `docs/` | Database schema, wireframes, tech stack notes | Done |
-| `tests/` | 63 tests | Grows with the code |
+| `tests/` | 82 tests | Grows with the code |
 | `ml/` | Willingness model | 50% |
 | `api/` | FastAPI backend | 50% |
 | `web/` | Wireframes now, website later | 50% and 100% |

@@ -1,0 +1,9 @@
+request_id,hospital_id,blood_group,units,urgency,needed_date
+R001,H01,AB+,2,normal,2026-12-02
+R002,H02,O+,2,critical,2026-12-01
+R003,H03,O+,1,urgent,2026-12-02
+R004,H01,O+,1,normal,2026-12-01
+R005,H01,B+,1,urgent,2026-12-01
+R006,H01,A+,2,urgent,2026-12-02
+R007,H01,AB+,1,normal,2026-12-02
+R008,H01,A+,2,normal,2026-12-02

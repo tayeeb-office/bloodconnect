@@ -73,6 +73,10 @@ def first_failed_unary(donor, request, hospital, rules) -> Optional[str]:
 
 
 # --- binary: same donor on two units ----------------------------------------
+SAME_DAY = "donor already used that day"
+INSIDE_GAP = "donor already used within the gap"
+
+
 def one_assignment_per_day(day_a: date, day_b: date) -> bool:
     return day_a != day_b
 
@@ -82,7 +86,16 @@ def gap_between_assignments(day_a: date, day_b: date, rules: Rules) -> bool:
     return abs((day_a - day_b).days) >= rules.gap_days
 
 
+def shared_donor_conflict(a: Variable, b: Variable, rules: Rules) -> Optional[str]:
+    """Name of the rule that stops one donor from serving units a and b, or None."""
+    day_a, day_b = a.request.needed_date, b.request.needed_date
+    if not one_assignment_per_day(day_a, day_b):
+        return SAME_DAY
+    if not gap_between_assignments(day_a, day_b, rules):
+        return INSIDE_GAP
+    return None
+
+
 def can_share_donor(a: Variable, b: Variable, rules: Rules) -> bool:
     """May units a and b both be given to one donor?"""
-    day_a, day_b = a.request.needed_date, b.request.needed_date
-    return one_assignment_per_day(day_a, day_b) and gap_between_assignments(day_a, day_b, rules)
+    return shared_donor_conflict(a, b, rules) is None
