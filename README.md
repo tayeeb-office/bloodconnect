@@ -65,6 +65,22 @@ Result of `python run_demo.py all`, plain backtracking with a limit of 200,000 s
 
 `python run_demo.py <name>` also lists which rule blocked how many times and which units got the search stuck.
 
+## ML training data
+
+`data/training/` has 20,000 synthetic donors (train 70%, validation 15%, test 15%). Blood group, gender, age and area are spread evenly and are not used to make the label, so the model cannot learn a bias from them. Details: `data/training/README.md`.
+
+```
+python data/make_training_data.py     # rebuild, --check only compares
+python ml/check_training_data.py      # trains two simple models and checks fairness
+```
+
+| Training donors | 100 | 500 | 2,000 | 13,999 |
+|---|---|---|---|---|
+| Logistic regression, test ROC-AUC | 0.715 | 0.741 | 0.755 | 0.756 |
+| Random forest, test ROC-AUC | 0.696 | 0.726 | 0.742 | 0.747 |
+
+0.5 is guessing and 1.0 is perfect. The final model is still a 50% stage task.
+
 ## Folders
 
 | Folder | What is inside | Stage |
@@ -75,8 +91,8 @@ Result of `python run_demo.py all`, plain backtracking with a limit of 200,000 s
 | `astar/` | 60 Dhaka area nodes and area mapping | Nodes done, roads and A* at 50% |
 | `notebooks/` | Donor data exploration | Done |
 | `docs/` | Database schema, wireframes, tech stack notes | Done |
-| `tests/` | 82 tests | Grows with the code |
-| `ml/` | Willingness model | 50% |
+| `tests/` | 88 tests | Grows with the code |
+| `ml/` | Training data check now, willingness model later | 50% |
 | `api/` | FastAPI backend | 50% |
 | `web/` | Wireframes now, website later | 50% and 100% |
 
@@ -99,4 +115,4 @@ The donors in the CSV datasets count as already approved. Code: `donors/registry
 
 ## Data
 
-Synthetic, except for blood group, area and district, which come from a public volunteer list with names and phone numbers removed. Hospitals and requests are invented. Details: `data/raw/README.md`.
+The matching datasets are synthetic, except for blood group, area and district, which come from a public volunteer list with names and phone numbers removed. Hospitals and requests are invented. Details: `data/raw/README.md`. The ML training data is fully synthetic.
