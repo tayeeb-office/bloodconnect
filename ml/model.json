@@ -1,0 +1,52 @@
+{
+  "model": "logistic regression",
+  "features": [
+    "total_donations",
+    "never_donated",
+    "days_since_last_donation",
+    "available_any_day",
+    "max_travel_km",
+    "reported_unreachable",
+    "has_second_phone",
+    "past_requests",
+    "past_accepted",
+    "response_rate"
+  ],
+  "intercept": -0.036956,
+  "weights": [
+    0.506488,
+    -0.434947,
+    -0.255869,
+    0.079893,
+    0.063064,
+    -0.344786,
+    0.111826,
+    -0.23148,
+    0.359768,
+    0.293146
+  ],
+  "means": [
+    2.403957,
+    0.101864,
+    268.044432,
+    0.332238,
+    11.57997,
+    0.152154,
+    0.497107,
+    4.020787,
+    2.067505,
+    0.512591
+  ],
+  "scales": [
+    1.581661,
+    0.30247,
+    149.631683,
+    0.471016,
+    7.895888,
+    0.35917,
+    0.499992,
+    2.002052,
+    1.729042,
+    0.34337
+  ]
+}

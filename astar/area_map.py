@@ -36,7 +36,7 @@ def load_places():
 
 
 def distance_km(a, b):
-    """Straight-line (haversine) distance. Will also be the A* heuristic at 50%."""
+    """Straight-line (haversine) distance. Also the base of the A* heuristic."""
     lat1, lat2 = math.radians(a["lat"]), math.radians(b["lat"])
     dlat, dlon = lat2 - lat1, math.radians(b["lon"] - a["lon"])
     h = math.sin(dlat / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin(dlon / 2) ** 2
@@ -48,8 +48,8 @@ def nearest_node(point, nodes):
     return node, distance_km(point, node)
 
 
-def build_area_map(donor_rows):
-    """One row per (district, area): node_id, method and distance to the node."""
+def area_locator():
+    """Return locate(district, area) -> (node or None, method, km to the node)."""
     nodes = load_nodes()
     node_by_name = {n["name"].lower(): n for n in nodes}
     place_by_name = {p["place"].lower(): p for p in load_places()}
@@ -73,6 +73,12 @@ def build_area_map(donor_rows):
             return (node, "nearest", f"{km:.2f}") if km <= MAX_KM else (None, "outside_graph", "")
         return None, "not_recognised", ""
 
+    return locate
+
+
+def build_area_map(donor_rows):
+    """One row per (district, area): node_id, method and distance to the node."""
+    locate = area_locator()
     counts = Counter((r["district"], r["area"]) for r in donor_rows)
     rows = []
     for (district, area), donors in sorted(counts.items()):

@@ -39,6 +39,12 @@ def donation_gap(donor: Donor, request: Request, hospital: Hospital, rules: Rule
     return (request.needed_date - donor.last_donation_date).days >= rules.gap_days
 
 
+def not_booked(donor: Donor, request: Request, hospital: Hospital, rules: Rules) -> bool:
+    """The donor has no saved match on that day or within gap_days of it."""
+    return all(one_assignment_per_day(day, request.needed_date)
+               and gap_between_assignments(day, request.needed_date, rules) for day in donor.booked_days)
+
+
 def available_on_day(donor: Donor, request: Request, hospital: Hospital, rules: Rules) -> bool:
     if not rules.check_available_days or donor.available_days == "any_day":
         return True
@@ -47,7 +53,7 @@ def available_on_day(donor: Donor, request: Request, hospital: Hospital, rules: 
 
 
 def within_travel_time(donor: Donor, request: Request, hospital: Hospital, rules: Rules) -> bool:
-    """Hook for A*. Always passes until Rules has a travel function and a limit."""
+    """A* travel time limit. Always passes when Rules has no travel function or no limit."""
     if rules.travel_minutes is None or rules.max_travel_minutes is None:
         return True
     minutes = rules.travel_minutes(donor, hospital)
@@ -59,6 +65,7 @@ UNARY_CONSTRAINTS = (
     ("blood group not compatible", blood_compatible),
     ("not healthy enough to donate", healthy),
     ("donated too recently", donation_gap),
+    ("already matched to another request", not_booked),
     ("not available that day", available_on_day),
     ("too far or location unknown", within_travel_time),
 )

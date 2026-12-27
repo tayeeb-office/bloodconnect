@@ -1,8 +1,10 @@
-"""Match a dataset with plain backtracking and validate the result.
+"""Match a dataset and validate the result.
 
     python run_demo.py                  small dataset
     python run_demo.py rare_blood       any other dataset (python run_demo.py -h lists them)
     python run_demo.py all              one comparison table for every dataset
+    python run_demo.py tight --algorithm ac3_mrv     another algorithm (python benchmark.py compares all four)
+    python run_demo.py large --smart    also use A* travel time and the ML willingness score
     python run_demo.py all --csv results.csv    also save that table for Excel
 """
 import argparse
@@ -10,9 +12,11 @@ import csv
 import sys
 from collections import Counter
 
-from engine.backtracking import NO_SOLUTION, SOLVED, STEP_LIMIT, solve
+from engine.backtracking import ALGORITHMS, SOLVED, STEP_LIMIT
 from engine.loader import load_rows, to_donor, to_hospital, to_request
+from engine.matcher import DEFAULT_MAX_STEPS, PARTIAL, match
 from engine.model import build_problem
+from engine.smart import MAX_TRAVEL_MINUTES, preference, row_travel_minutes, smart_rules
 from engine.validator import validate
 
 # Easy ones first, then the test cases.
@@ -21,21 +25,23 @@ DATASETS = ["small", "medium", "large", "tight", "low_backtrack", "high_backtrac
 
 STATUS_TEXT = {
     SOLVED: "SOLVED",
-    NO_SOLUTION: "NO COMPLETE SOLUTION (searched everything), best partial match shown",
-    STEP_LIMIT: "STOPPED AT STEP LIMIT, best partial match shown",
+    PARTIAL: "TOO FEW DONORS: the empty units cannot be added to this match",
+    STEP_LIMIT: "STOPPED AT STEP LIMIT: a better match may exist",
 }
-SHORT_STATUS = {SOLVED: "solved", NO_SOLUTION: "no full match", STEP_LIMIT: "step limit"}
+SHORT_STATUS = {SOLVED: "solved", PARTIAL: "too few donors", STEP_LIMIT: "step limit"}
 
 
-def run(name, max_steps):
-    """Solve and validate one dataset."""
+def run(name, max_steps, algorithm="backtracking", smart=False):
+    """Solve and validate one dataset. smart = with A* travel time and ML score."""
     donor_rows, hospital_rows, request_rows = load_rows(name)
     problem = build_problem([to_donor(r) for r in donor_rows], [to_hospital(r) for r in hospital_rows],
-                            [to_request(r) for r in request_rows])
-    result = solve(problem, max_steps)
+                            [to_request(r) for r in request_rows],
+                            **({"rules": smart_rules(), "preference": preference} if smart else {}))
+    result = match(problem, algorithm, max_steps)
+    travel = {"travel_minutes": row_travel_minutes(hospital_rows), "max_travel_minutes": MAX_TRAVEL_MINUTES}
     violations = validate(
         [(v.request.request_id, v.unit_no, d.donor_id) for v, d in result.assignment.items()],
-        donor_rows, request_rows)
+        donor_rows, request_rows, **(travel if smart else {}))
     return problem, result, violations, len(donor_rows), len(request_rows)
 
 
@@ -43,11 +49,13 @@ def impossible_units(problem):
     return sum(len(domain) == 0 for domain in problem.domains.values())
 
 
-def print_one(name, max_steps):
-    problem, result, violations, donor_count, request_count = run(name, max_steps)
+def print_one(name, max_steps, algorithm="backtracking", smart=False):
+    problem, result, violations, donor_count, request_count = run(name, max_steps, algorithm, smart)
     units = len(problem.variables)
 
-    print(f"BloodConnect | dataset: {name} | algorithm: plain backtracking")
+    print(f"BloodConnect | dataset: {name} | algorithm: {ALGORITHMS[algorithm]}")
+    if smart:
+        print(f"With A* travel time (at most {MAX_TRAVEL_MINUTES} minutes) and ML willingness score")
     print(f"{donor_count} donors, {request_count} requests, {units} units\n")
 
     print(f"{'Unit':<9}{'Needs':<7}{'Urgency':<10}{'Date':<12}{'Options':<9}Donor")
@@ -55,6 +63,9 @@ def print_one(name, max_steps):
         request = variable.request
         donor = result.assignment.get(variable)
         who = f"{donor.donor_id} {donor.name} ({donor.blood_group}, {donor.area})" if donor else "-- UNMATCHED --"
+        if donor and smart:
+            minutes = problem.rules.travel_minutes(donor, problem.hospitals[request.hospital_id])
+            who += f", {minutes:.0f} min, willingness {donor.willingness:.2f}"
         print(f"{variable.name:<9}{request.blood_group:<7}{request.urgency:<10}"
               f"{request.needed_date.isoformat():<12}{len(problem.domains[variable]):<9}{who}")
 
@@ -85,16 +96,18 @@ def print_one(name, max_steps):
     print(f"Impossible : {impossible_units(problem)} units with no possible donor")
     print(f"Search     : {result.steps} steps, {result.backtracks} backtracks, {result.seconds * 1000:.1f} ms")
     print(f"Blocked    : {result.blocked.total()} rule violations stopped during the search")
+    if algorithm != "backtracking":
+        print(f"Look-ahead : {result.pruned} donors removed before they were tried")
     print(f"Validator  : {len(violations)} violations")
     for line in violations:
         print(f"  {line}")
     return len(violations)
 
 
-def print_all(max_steps, csv_path=None):
+def print_all(max_steps, csv_path=None, algorithm="backtracking", smart=False):
     rows = []
     for name in DATASETS:
-        problem, result, violations, donor_count, _ = run(name, max_steps)
+        problem, result, violations, donor_count, _ = run(name, max_steps, algorithm, smart)
         rows.append({
             "Dataset": name, "Donors": donor_count, "Units": len(problem.variables),
             "Matched": len(result.assignment), "Impossible": impossible_units(problem),
@@ -102,21 +115,21 @@ def print_all(max_steps, csv_path=None):
             "Violations": len(violations), "Status": SHORT_STATUS[result.status],
         })
 
-    print("BloodConnect | all datasets | algorithm: plain backtracking\n")
+    print(f"BloodConnect | all datasets | algorithm: {ALGORITHMS[algorithm]}{' | with A* and ML' if smart else ''}\n")
     print("".join(f"{column:<16}" if column == "Dataset" else f"{column:>11}" for column in list(rows[0])[:-1])
           + "  Status")
     for row in rows:
         *cells, status = row.values()
         print(f"{cells[0]:<16}" + "".join(f"{cell:>11}" for cell in cells[1:]) + f"  {status}")
-    print(f"""
+    print("""
 Impossible : units with no possible donor, known before the search starts
 Steps      : donors tried
 Backtracks : choices undone
 Blocked    : rule violations stopped during the search (same donor twice on a day or within 120 days)
 Violations : broken rules in the final match, counted by the separate validator. Must be 0
 Status     : solved = every possible unit is matched
-             no full match = searched everything, the units cannot all be matched together
-             step limit = stopped after {max_steps} steps, so a better match may exist""")
+             too few donors = the search proved that no empty unit can be added
+             step limit = a search was stopped early, so a better match may exist""")
 
     if csv_path:
         with open(csv_path, "w", newline="", encoding="utf-8") as f:
@@ -128,15 +141,20 @@ Status     : solved = every possible unit is matched
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="BloodConnect: plain backtracking demo")
+    parser = argparse.ArgumentParser(description="BloodConnect: matching demo")
     parser.add_argument("dataset", nargs="?", default="small", choices=DATASETS + ["all"])
-    parser.add_argument("--max-steps", type=int, default=200_000)
+    parser.add_argument("--max-steps", type=int, default=DEFAULT_MAX_STEPS, help="for the first try with every unit")
+    parser.add_argument("--algorithm", default="backtracking", choices=list(ALGORITHMS))
+    parser.add_argument("--smart", action="store_true", help="use A* travel time and the ML willingness score")
     parser.add_argument("--csv", help="with 'all': save the comparison table to this file")
     args = parser.parse_args()
     if args.csv and args.dataset != "all":
         parser.error("--csv works only with 'all'")
 
-    violations = print_all(args.max_steps, args.csv) if args.dataset == "all" else print_one(args.dataset, args.max_steps)
+    if args.dataset == "all":
+        violations = print_all(args.max_steps, args.csv, args.algorithm, args.smart)
+    else:
+        violations = print_one(args.dataset, args.max_steps, args.algorithm, args.smart)
     return 1 if violations else 0
 
 

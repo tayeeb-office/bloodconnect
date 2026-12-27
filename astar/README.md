@@ -1,12 +1,14 @@
 # Dhaka area graph
 
-20% stage: nodes only. Roads and A* come at the 50% stage.
+`python astar/route.py Uttara Dhanmondi` shows a route and compares A* with Dijkstra.
 
 | File | What it is |
 |---|---|
 | `nodes.csv` | 60 areas with approximate lat/lon |
 | `places.csv` | Smaller places that are mapped to their nearest node |
 | `area_aliases.csv` | Different spellings in the donor file, for example Shamoli = Shyamoli |
+| `roads.csv` | Roads between neighbouring areas, with a type: highway 30, main 18, local 12 km/h |
+| `route.py` | A* and Dijkstra, and the travel time for the matching |
 | `area_map.py` | Builds `data/area_node_map.csv` |
 
 ## How good are the coordinates?
@@ -14,7 +16,12 @@
 They are approximate area centres typed by hand, not survey data. We compared 30 nodes and places with
 market locations from OpenStreetMap (through the npm package `bangladesh-geojson`): the middle
 difference was about 0.2 km and the largest 0.9 km. The others were not checked.
-Look at them on a map before building the roads.
+
+## How good are the roads?
+
+They are typed by hand from general knowledge of Dhaka, not taken from a map service. Road length is the straight
+line x 1.25, and the speeds are rough guesses for city traffic. 5 minutes are added to every trip. So the minutes are
+good enough to compare donors, but they are not real travel times. Look at the roads on a map before the final report.
 
 ## Which donors can be placed
 

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blood requests | BloodConnect</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <b class="brand">BloodConnect</b>
+  <span class="account"><span id="hospital"></span><button id="logout" class="plain">Log out</button></span>
+</header>
+<main>
+  <div class="two">
+    <section class="box">
+      <h2>New blood request</h2>
+      <form id="new-request">
+        <label>Blood group
+          <select name="blood_group">
+            <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+            <option>O+</option><option>O-</option><option>AB+</option><option>AB-</option>
+          </select>
+        </label>
+        <label>Units<input name="units" type="number" min="1" max="10" value="1" required></label>
+        <label>Urgency
+          <select name="urgency">
+            <option value="critical">Critical</option><option value="urgent">Urgent</option>
+            <option value="normal" selected>Normal</option>
+          </select>
+        </label>
+        <label>Needed on<input name="needed_date" type="date" required></label>
+        <button>Post request</button>
+        <p id="form-message" class="error" role="alert"></p>
+      </form>
+    </section>
+    <section class="box">
+      <h2>My requests</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Request</th><th>Needs</th><th>Urgency</th><th>Date</th><th>Status</th><th></th></tr></thead>
+          <tbody id="requests"></tbody>
+        </table>
+      </div>
+      <p id="no-requests" class="note" hidden>No requests yet. Post the first one with the form.</p>
+    </section>
+  </div>
+  <section class="box" id="result" hidden>
+    <h2 id="result-title"></h2>
+    <p id="result-message" role="status"></p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Unit</th><th>Donor</th><th>Group</th><th>Area</th><th>Phone</th><th>Travel</th><th>Willingness</th><th>Status</th></tr></thead>
+        <tbody id="units"></tbody>
+      </table>
+    </div>
+    <p class="note">Full name, phone and exact area stay hidden until the donor accepts. Travel time and willingness are estimates.</p>
+  </section>
+</main>
+<script type="module" src="/static/hospital.js"></script>
+</body>
+</html>

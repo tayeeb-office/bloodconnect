@@ -25,6 +25,8 @@ class Donor:
     area: str = ""
     node_id: Optional[str] = None        # node in the Dhaka graph, None = location unknown
     approved: bool = True                # False until an admin accepts a new volunteer
+    willingness: Optional[float] = None  # ML score 0 to 1, None = not known
+    booked_days: tuple[date, ...] = ()   # days this donor already gives blood for a saved match
 
 
 @dataclass(frozen=True)
@@ -77,7 +79,7 @@ class Rules:
     """Settings that the admin will be able to change on the website."""
     gap_days: int = 120
     check_available_days: bool = True
-    # Hook for the 50% stage: A* will supply travel_minutes. Off while either is None.
+    # Travel limit with A* times (see engine/smart.py). Off while either is None.
     max_travel_minutes: Optional[float] = None
     travel_minutes: Optional[TravelTime] = None
 
@@ -90,8 +92,12 @@ class Problem:
     rules: Rules
 
 
-def build_problem(donors, hospitals, requests, rules: Rules = Rules()) -> Problem:
-    """Turn requests into variables and filter donors into each variable's domain."""
+def build_problem(donors, hospitals, requests, rules: Rules = Rules(),
+                  preference: Optional[Callable[[Donor, Hospital, Rules], float]] = None) -> Problem:
+    """Turn requests into variables and filter donors into each variable's domain.
+
+    preference: optional soft score. Donors with a higher score are tried first.
+    """
     from engine.constraints import first_failed_unary
 
     hospital_by_id = {h.hospital_id: h for h in hospitals}
@@ -107,6 +113,9 @@ def build_problem(donors, hospitals, requests, rules: Rules = Rules()) -> Proble
                 keep.append(donor)
             else:
                 removed[failed] = removed.get(failed, 0) + 1
+        if preference is not None:
+            hospital = hospital_by_id[request.hospital_id]
+            keep.sort(key=lambda donor: preference(donor, hospital, rules), reverse=True)
         for unit_no in range(1, request.units + 1):
             variable = Variable(request, unit_no)
             variables.append(variable)

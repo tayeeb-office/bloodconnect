@@ -1,0 +1,41 @@
+Dataset,Algorithm,Units,Possible,Matched,Success,Unmatched,Steps,Backtracks,Runtime_ms,Violations,Status
+small,backtracking,14,14,14,100.0,0,58,0,0.09,0,solved
+small,forward_checking,14,14,14,100.0,0,14,0,0.21,0,solved
+small,ac3,14,14,14,100.0,0,14,0,0.2,0,solved
+small,ac3_mrv,14,14,14,100.0,0,14,0,0.29,0,solved
+medium,backtracking,52,52,52,100.0,0,287,0,0.45,0,solved
+medium,forward_checking,52,52,52,100.0,0,52,0,1.59,0,solved
+medium,ac3,52,52,52,100.0,0,52,0,2.08,0,solved
+medium,ac3_mrv,52,52,52,100.0,0,52,0,2.72,0,solved
+large,backtracking,134,134,127,94.8,7,94597,2793,124.15,0,step limit
+large,forward_checking,134,134,127,94.8,7,42179,33139,1310.21,0,step limit
+large,ac3,134,134,128,95.5,6,40324,31272,2327.44,0,step limit
+large,ac3_mrv,134,134,133,99.3,1,30911,21906,6328.73,0,step limit
+tight,backtracking,39,39,26,66.7,13,47590,2452,34.12,0,step limit
+tight,forward_checking,39,39,26,66.7,13,46351,45709,818.69,0,step limit
+tight,ac3,39,39,26,66.7,13,46351,45726,2360.06,0,step limit
+tight,ac3_mrv,39,39,27,69.2,12,44378,43803,2803.12,0,step limit
+low_backtrack,backtracking,12,12,12,100.0,0,47,0,0.08,0,solved
+low_backtrack,forward_checking,12,12,12,100.0,0,12,0,0.15,0,solved
+low_backtrack,ac3,12,12,12,100.0,0,12,0,0.18,0,solved
+low_backtrack,ac3_mrv,12,12,12,100.0,0,12,0,0.23,0,solved
+high_backtrack,backtracking,12,12,11,91.7,1,22149,3363,18.84,0,step limit
+high_backtrack,forward_checking,12,12,11,91.7,1,22066,21982,186.15,0,step limit
+high_backtrack,ac3,12,12,11,91.7,1,22066,21986,325.69,0,step limit
+high_backtrack,ac3_mrv,12,12,12,100.0,0,12,0,0.22,0,solved
+rare_blood,backtracking,21,21,10,47.6,11,23534,5620,23.15,0,step limit
+rare_blood,forward_checking,21,21,10,47.6,11,2952,2897,29.92,0,too few donors
+rare_blood,ac3,21,21,10,47.6,11,1070,1015,21.77,0,too few donors
+rare_blood,ac3_mrv,21,21,10,47.6,11,793,738,13.28,0,too few donors
+critical_day,backtracking,28,28,24,85.7,4,28982,2757,21.4,0,step limit
+critical_day,forward_checking,28,28,24,85.7,4,28300,27910,370.34,0,step limit
+critical_day,ac3,28,28,24,85.7,4,28300,27918,886.45,0,step limit
+critical_day,ac3_mrv,28,28,28,100.0,0,28,0,0.9,0,solved
+recent_donors,backtracking,14,14,10,71.4,4,14085,2653,12.38,0,step limit
+recent_donors,forward_checking,14,14,10,71.4,4,2365,2310,22.62,0,too few donors
+recent_donors,ac3,14,14,10,71.4,4,1333,1278,23.68,0,too few donors
+recent_donors,ac3_mrv,14,14,10,71.4,4,520,465,7.67,0,too few donors
+impossible,backtracking,22,17,17,77.3,5,80,0,0.11,0,solved
+impossible,forward_checking,22,17,17,77.3,5,17,0,0.24,0,solved
+impossible,ac3,22,17,17,77.3,5,17,0,0.27,0,solved
+impossible,ac3_mrv,22,17,17,77.3,5,17,0,0.36,0,solved

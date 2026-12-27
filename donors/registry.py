@@ -5,18 +5,21 @@
 3. An admin can also add a donor directly. That donor is approved at once and has no login.
 
 Every step is written to audit_log. The functions work on a SQLite connection that already has
-docs/schema.sql. The API and the web pages will call the same steps later.
+docs/schema.sql. api/main.py calls the same steps.
 """
 from __future__ import annotations
 
 import sqlite3
 import uuid
+from collections import defaultdict
 from dataclasses import dataclass
 from datetime import date
 from typing import Optional
 
+from astar.area_map import area_locator
 from engine.compatibility import BLOOD_GROUPS
 from engine.model import Donor
+from ml.score import willingness
 
 MIN_AGE, MAX_AGE, MIN_WEIGHT_KG = 18, 60, 50
 AVAILABLE_DAYS = ("any_day", "weekdays", "weekends")
@@ -87,13 +90,30 @@ def pending_volunteers(db: sqlite3.Connection) -> list[tuple[str, str, str]]:
                       "ORDER BY donor_id").fetchall()
 
 
-def load_donors(db: sqlite3.Connection) -> list[Donor]:
-    """Donors for the matching engine. Pending ones are included: the engine removes them and says why."""
+def load_donors(db: sqlite3.Connection, today: Optional[date] = None) -> list[Donor]:
+    """Donors for the matching engine. Pending ones are included: the engine removes them and says why.
+
+    Each donor also gets the ML willingness score and the days already promised to a saved match.
+    """
+    today = today or date.today()
+    booked = defaultdict(list)
+    for donor_id, day in db.execute("SELECT donor_id, donation_date FROM matches "
+                                    "WHERE status IN ('proposed', 'accepted', 'donated')"):
+        booked[donor_id].append(date.fromisoformat(day))
     rows = db.execute("SELECT donor_id, name, blood_group, health_eligible, last_donation_date, available_days, "
-                      "area, node_id, approval_status FROM donors WHERE is_available = 1 ORDER BY donor_id")
+                      "area, node_id, approval_status, total_donations, max_travel_km, reported_unreachable, "
+                      "has_second_phone, past_requests, past_accepted FROM donors WHERE is_available = 1 ORDER BY donor_id")
     return [Donor(donor_id=r[0], name=r[1], blood_group=r[2], health_eligible=bool(r[3]),
                   last_donation_date=date.fromisoformat(r[4]) if r[4] else None, available_days=r[5],
-                  area=r[6] or "", node_id=r[7], approved=r[8] == "approved") for r in rows]
+                  area=r[6] or "", node_id=r[7], approved=r[8] == "approved",
+                  willingness=_score(r, today), booked_days=tuple(booked[r[0]])) for r in rows]
+
+
+def _score(r, today: date) -> float:
+    days = (today - date.fromisoformat(r[4])).days if r[4] else -1
+    return willingness({"total_donations": r[9] if r[4] else 0, "days_since_last_donation": days,
+                        "available_days": r[5], "max_travel_km": r[10], "reported_unreachable": r[11],
+                        "has_second_phone": r[12], "past_requests": r[13], "past_accepted": r[14]})
 
 
 def _check_admin(db, user_id):
@@ -120,13 +140,15 @@ def _insert_donor(db, form: DonorForm, user_id, status, added_by) -> str:
     last = db.execute("SELECT MAX(CAST(SUBSTR(donor_id, 2) AS INTEGER)) FROM donors").fetchone()[0] or 0
     donor_id = f"D{last + 1:04d}"
     healthy = MIN_AGE <= form.age <= MAX_AGE and form.weight_kg >= MIN_WEIGHT_KG and not form.has_illness
+    node = area_locator()(form.district, form.area.strip() or "Unknown")[0]   # None = location unknown
     db.execute(
         "INSERT INTO donors (donor_id, user_id, name, phone, blood_group, age, weight_kg, health_eligible, district, "
-        "area, last_donation_date, available_days, approval_status, added_by) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+        "area, node_id, last_donation_date, total_donations, available_days, approval_status, added_by) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
         (donor_id, user_id, form.name.strip(), form.phone.strip(), form.blood_group, form.age, form.weight_kg,
-         int(healthy), form.district, form.area,
+         int(healthy), form.district, form.area.strip(), node["node_id"] if node else None,
          form.last_donation_date.isoformat() if form.last_donation_date else None,
-         form.available_days, status, added_by))
+         1 if form.last_donation_date else 0, form.available_days, status, added_by))
     return donor_id
 
 

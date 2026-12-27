@@ -10,6 +10,13 @@ CREATE TABLE users (
     created_at    TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
+-- One row = one login. Only a hash of the cookie value is saved.
+CREATE TABLE sessions (
+    token_hash    TEXT PRIMARY KEY,
+    user_id       TEXT NOT NULL REFERENCES users (user_id),
+    expires_at    TEXT NOT NULL                  -- UTC, ISO format
+);
+
 CREATE TABLE hospitals (
     hospital_id   TEXT PRIMARY KEY,
     user_id       TEXT UNIQUE REFERENCES users (user_id),
@@ -34,7 +41,12 @@ CREATE TABLE donors (
     total_donations    INTEGER NOT NULL DEFAULT 0,
     is_available       INTEGER NOT NULL DEFAULT 1 CHECK (is_available IN (0, 1)),
     available_days     TEXT NOT NULL DEFAULT 'any_day' CHECK (available_days IN ('any_day', 'weekdays', 'weekends')),
-    willingness_score  REAL,                     -- filled by the ML model at the 50% stage
+    max_travel_km      INTEGER NOT NULL DEFAULT 10,
+    reported_unreachable INTEGER NOT NULL DEFAULT 0 CHECK (reported_unreachable IN (0, 1)),
+    has_second_phone   INTEGER NOT NULL DEFAULT 0 CHECK (has_second_phone IN (0, 1)),
+    past_requests      INTEGER NOT NULL DEFAULT 0,
+    past_accepted      INTEGER NOT NULL DEFAULT 0,
+    willingness_score  REAL,                     -- from the ML model, saved when the donor is matched
     approval_status    TEXT NOT NULL DEFAULT 'pending' CHECK (approval_status IN ('pending', 'approved', 'rejected')),
     added_by           TEXT NOT NULL DEFAULT 'volunteer' CHECK (added_by IN ('volunteer', 'admin', 'seed'))
 );
@@ -61,7 +73,7 @@ CREATE TABLE matches (
     status         TEXT NOT NULL DEFAULT 'proposed'
                    CHECK (status IN ('proposed', 'accepted', 'declined', 'donated', 'cancelled')),
     algorithm      TEXT NOT NULL,
-    travel_minutes REAL,                         -- filled by A* at the 50% stage
+    travel_minutes REAL,                         -- from A*
     created_at     TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 

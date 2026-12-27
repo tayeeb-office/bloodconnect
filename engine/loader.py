@@ -6,6 +6,7 @@ from datetime import date
 from pathlib import Path
 
 from engine.model import Donor, Hospital, Request
+from ml.score import willingness
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data" / "generated"
 
@@ -29,6 +30,7 @@ def to_donor(row: dict) -> Donor:
         available_days=row["available_days"], area=row["area"], node_id=row.get("node_id") or None,
         # The CSV datasets have no such column: seeded donors count as approved.
         approved=row.get("approval_status", "approved") == "approved",
+        willingness=willingness(row),
     )
 
 

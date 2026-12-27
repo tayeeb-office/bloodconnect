@@ -1,0 +1,97 @@
+from,to,road_type
+Gazipur,Tongi,highway
+Tongi,Abdullahpur,highway
+Abdullahpur,Uttara,highway
+Abdullahpur,Uttara Sector 10-14,local
+Uttara,Uttara Sector 10-14,local
+Uttara,Airport,highway
+Uttara Sector 10-14,Mirpur 12,main
+Airport,Dakshinkhan,local
+Abdullahpur,Dakshinkhan,local
+Airport,Khilkhet,highway
+Khilkhet,Kuril,highway
+Kuril,Bashundhara R/A,local
+Kuril,Baridhara,main
+Kuril,Banani,highway
+Bashundhara R/A,Baridhara,main
+Baridhara,Badda,main
+Baridhara,Gulshan 2,local
+Gulshan 2,Banani,local
+Gulshan 2,Gulshan 1,main
+Gulshan 1,Badda,main
+Gulshan 1,Mohakhali,main
+Banani,Mohakhali,highway
+Banani,Cantonment,local
+Cantonment,Mirpur 14,local
+Mirpur 14,Banani,main
+Mirpur 14,Mirpur 10,main
+Mirpur 10,Mirpur 2,main
+Mirpur 2,Mirpur 1,main
+Mirpur 1,Gabtoli,main
+Mirpur 1,Kallyanpur,main
+Mirpur 10,Mirpur 11,main
+Mirpur 11,Mirpur 12,main
+Mirpur 10,Shewrapara,main
+Shewrapara,Agargaon,main
+Agargaon,Farmgate,main
+Agargaon,Shyamoli,main
+Agargaon,Mohakhali,main
+Gabtoli,Kallyanpur,main
+Kallyanpur,Shyamoli,main
+Shyamoli,Mohammadpur,local
+Shyamoli,Lalmatia,main
+Mohammadpur,Bosila,local
+Mohammadpur,Lalmatia,local
+Lalmatia,Dhanmondi,main
+Lalmatia,Farmgate,main
+Dhanmondi,Kalabagan,main
+Dhanmondi,Zigatola,main
+Zigatola,Hazaribagh,local
+Zigatola,Nilkhet,main
+Hazaribagh,Lalbagh,local
+Bosila,Hazaribagh,local
+Kalabagan,Karwan Bazar,main
+Kalabagan,Nilkhet,main
+Farmgate,Karwan Bazar,main
+Farmgate,Tejgaon,main
+Farmgate,Mohakhali,main
+Tejgaon,Mohakhali,main
+Tejgaon,Moghbazar,main
+Tejgaon,Gulshan 1,main
+Karwan Bazar,Shahbag,main
+Karwan Bazar,Moghbazar,main
+Karwan Bazar,Rampura,main
+Moghbazar,Malibagh,main
+Moghbazar,Shantinagar,main
+Malibagh,Rampura,main
+Malibagh,Khilgaon,main
+Malibagh,Shantinagar,main
+Rampura,Badda,main
+Rampura,Banasree,main
+Banasree,Demra,main
+Khilgaon,Basabo,local
+Khilgaon,Rampura,local
+Basabo,Mugda,main
+Basabo,Kamalapur,local
+Mugda,Kamalapur,main
+Mugda,Jatrabari,main
+Kamalapur,Motijheel,main
+Shantinagar,Motijheel,main
+Shantinagar,Shahbag,main
+Motijheel,Wari,main
+Shahbag,Nilkhet,main
+Shahbag,Motijheel,main
+Nilkhet,Lalbagh,local
+Lalbagh,Old Dhaka,local
+Shahbag,Old Dhaka,main
+Old Dhaka,Wari,local
+Old Dhaka,Keraniganj,main
+Wari,Jatrabari,main
+Jatrabari,Shonir Akhra,highway
+Jatrabari,Jurain,main
+Jatrabari,Demra,main
+Jurain,Keraniganj,main
+Jurain,Narayanganj,main
+Shonir Akhra,Narayanganj,highway
+Shonir Akhra,Demra,main
+Gabtoli,Savar,highway

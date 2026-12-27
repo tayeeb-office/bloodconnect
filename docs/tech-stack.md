@@ -1,6 +1,6 @@
 # Tech stack notes
 
-**Status: proposal.** The team (and the teacher, if needed) must confirm it before the 50% stage.
+**Used at the 50% stage:** FastAPI, SQLite through Python's own `sqlite3`, and plain HTML pages with a little JavaScript that call the API (no template engine needed). The rest of the table is still a proposal. SQLAlchemy or another way to reach PostgreSQL is a task for the 100% stage.
 
 | Part | Proposal | Why | Other option |
 |---|---|---|---|
